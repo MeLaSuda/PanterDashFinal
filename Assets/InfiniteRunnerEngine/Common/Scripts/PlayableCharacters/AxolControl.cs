@@ -1,0 +1,235 @@
+﻿using UnityEngine;
+using System.Collections;
+using MoreMountains.Tools;
+
+namespace MoreMountains.InfiniteRunnerEngine
+{	
+	public class AxolControl : PlayableCharacter 
+	{
+		/// the vertical force applied to the character when jumping
+		public float JumpForce = 20f;
+		public float FlyForce = 20f;
+
+		/// the number of jumps allowed
+		public int NumberOfJumpsAllowed=2;
+	    /// the minimum time (in seconds) allowed between two consecutive jumps
+	    public float CooldownBetweenJumps = 0f;
+		/// can the character jump only when grounded ?
+		public bool JumpsAllowedWhenGroundedOnly;
+		/// the speed at which the character falls back down again when the jump button is released
+		public float JumpReleaseSpeed = 50f; 
+		/// if this is set to false, the jump height won't depend on the jump button release speed
+		public bool JumpProportionalToPress = true;
+		/// the minimal time, in seconds, that needs to have passed for a new jump to be authorized
+		public float MinimalDelayBetweenJumps = 0.02f;
+			
+		public int _numberOfJumpsLeft;
+		public float flyAfterTime;
+
+		protected bool _running=false;
+		protected bool _jumping=false;
+
+		protected bool _flying=false;
+
+		protected float _lastJumpTime;
+
+		protected float _startPressTime;
+
+		/// <summary>
+		/// On Start() we initialize the last jump time
+		/// </summary>
+		protected override void Start()
+		{
+			_lastJumpTime=Time.time;
+			_numberOfJumpsLeft = NumberOfJumpsAllowed;
+		}
+
+
+
+		/// <summary>
+		/// Updates all mecanim animators.
+		/// </summary>
+		protected override void UpdateAllMecanimAnimators()
+		{		
+			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Running", _running);
+			MMAnimator.UpdateAnimatorBoolIfExists(_animator,"Grounded",_grounded);
+			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Jumping", _jumping);
+			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Flying", _flying);
+			MMAnimator.UpdateAnimatorFloatIfExists(_animator, "VerticalSpeed", _rigidbodyInterface.Velocity.y);
+		}
+		
+		/// <summary>
+		/// What happens when the main action button button is pressed
+		/// </summary>
+		public override void MainActionStart()
+		{	
+			_startPressTime = Time.time;
+		}
+
+		public override void MainActionEnd()
+		{	
+			_flying = false;
+		}
+
+		public override void MainActionOngoing()
+		{
+			if (GameManager.Instance.Status != GameManager.GameStatus.GameInProgress)
+			{
+				return;
+	        }
+
+			_flying=true;
+			ApplyFlyForce();
+
+			// Use this if you want to seperate jumping from flying
+			/*
+			if(Time.time - _startPressTime > flyAfterTime)
+			{
+				_flying = true;
+				ApplyFlyForce();
+			}
+			else
+			{
+				Jump();
+			}
+			*/
+		}
+		
+		/// <summary>
+		/// On update, we update the animator and try to reset the jumper's position
+		/// </summary>
+		protected  void FixedUpdate ()
+		{
+			// we send our various states to the animator.      
+			UpdateAllMecanimAnimators ();		
+
+			// we determine the distance between the ground and the Jumper
+			ComputeDistanceToTheGround();
+			// if we're supposed to reset the player's position, we lerp its position to its initial position
+			ResetPosition();
+			// we check if the player is out of the death bounds or not
+	        CheckDeathConditions ();
+
+			// we reset our jump variables if needed
+			if (_grounded && (GameManager.Instance.Status == GameManager.GameStatus.GameInProgress))
+			{
+				_running = true;
+				_jumping = false;
+				_flying = false;
+				if (Time.time - _lastJumpTime > MinimalDelayBetweenJumps)
+				{
+					_numberOfJumpsLeft = NumberOfJumpsAllowed;
+				}
+			}
+			//__if(!_grounded && !_flying){_jumping=true;}
+			if(_rigidbodyInterface.Velocity.y < -5.0f)
+				_rigidbodyInterface.InternalRigidBody2D.drag=1.0f;
+			else
+				_rigidbodyInterface.InternalRigidBody2D.drag = 0.1f;
+			
+		}
+        public void Run()
+        {
+            _running = true;
+        }
+		public virtual void Jump()
+		{
+			if (!EvaluateJumpConditions())
+			{
+				return;
+			}
+
+			PerformJump ();
+		}
+
+		protected virtual void PerformJump() 
+		{
+			_lastJumpTime=Time.time;
+			// we jump and decrease the number of jumps left
+			_numberOfJumpsLeft--;
+
+			// if the character is falling down, we reset its velocity
+			if (_rigidbodyInterface.Velocity.y < 0)
+			{
+				_rigidbodyInterface.Velocity = Vector3.zero;
+			}
+
+			// we make our character jump
+			ApplyJumpForce();
+			MMEventManager.TriggerEvent(new MMGameEvent("Jump"));
+
+			_lastJumpTime = Time.time;
+			_jumping =true;
+			_running=false;
+		}
+
+
+		protected virtual void ApplyFlyForce()
+		{
+			_rigidbodyInterface.AddForce(Vector3.up * FlyForce);
+		}
+
+		protected virtual void ApplyJumpForce()
+		{
+			if (_rigidbodyInterface.Velocity.y < 0)
+			{
+				_rigidbodyInterface.Velocity = Vector3.zero;
+			}
+
+			_rigidbodyInterface.AddRelativeForce(Vector3.up * JumpForce);
+		}
+
+		protected virtual bool EvaluateJumpConditions()
+		{
+			// if the character is not grounded and is only allowed to jump when grounded, we do not jump
+			if (JumpsAllowedWhenGroundedOnly && !_grounded)
+			{
+				return false;
+			}
+
+			// if the character doesn't have any jump left, we do not jump
+			if (_numberOfJumpsLeft <= 0)
+			{
+				return false;
+			}
+
+			// if we're still in cooldown from the last jump AND this is not the first jump, we do not jump
+			if ((Time.time - _lastJumpTime < CooldownBetweenJumps) && (_numberOfJumpsLeft!=NumberOfJumpsAllowed))
+			{
+				return false;
+			}
+			return true;
+		}
+		
+
+		/*
+		/// <summary>
+		/// What happens when the main action button button is released
+		/// </summary>
+		public override void MainActionEnd()
+		{
+			// we initiate the descent
+			if (JumpProportionalToPress)
+			{
+				StartCoroutine(JumpSlow());	
+			}
+		}
+		
+		/// <summary>
+		/// Slows the player's jump
+		/// </summary>
+		/// <returns>The slow.</returns>
+		public virtual IEnumerator JumpSlow()
+		{
+			while (_rigidbodyInterface.Velocity.y > 0)
+			{			
+				Vector3 newGravity = Vector3.up * (_rigidbodyInterface.Velocity.y - JumpReleaseSpeed * Time.deltaTime);
+				_rigidbodyInterface.Velocity = new Vector3(_rigidbodyInterface.Velocity.x,newGravity.y,_rigidbodyInterface.Velocity.z);
+				yield return 0;
+			}
+		}
+		*/
+		
+				
+	}
+}
