@@ -124,7 +124,7 @@ MonoBehaviour:
   GroundDistanceTolerance: 0.1
   _grounded: 0
   JumpForce: 1
-  FlyForce: 0.5
+  FlyForce: 0.25
   NumberOfJumpsAllowed: 1
   CooldownBetweenJumps: 0
   JumpsAllowedWhenGroundedOnly: 1
@@ -157,7 +157,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.3, y: 1}
+  m_Size: {x: 0.75, y: 1}
   m_EdgeRadius: 0
 --- !u!114 &847189453402733200
 MonoBehaviour:

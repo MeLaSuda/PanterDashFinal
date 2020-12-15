@@ -121,13 +121,18 @@ namespace MoreMountains.InfiniteRunnerEngine
 					_numberOfJumpsLeft = NumberOfJumpsAllowed;
 				}
 			}
-			//__if(!_grounded && !_flying){_jumping=true;}
+			
+			if(!_grounded && !_flying){_jumping=true;}
+
+			
 			if(_rigidbodyInterface.Velocity.y < -5.0f)
 				_rigidbodyInterface.InternalRigidBody2D.drag=1.0f;
 			else
 				_rigidbodyInterface.InternalRigidBody2D.drag = 0.1f;
 			
 		}
+
+
         public void Run()
         {
             _running = true;
@@ -166,6 +171,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 		protected virtual void ApplyFlyForce()
 		{
+			if (_rigidbodyInterface.Velocity.y < 0)
+				_rigidbodyInterface.Velocity = Vector3.zero;
+			
 			_rigidbodyInterface.AddForce(Vector3.up * FlyForce);
 		}
 
