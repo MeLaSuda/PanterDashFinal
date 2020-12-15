@@ -193,7 +193,10 @@
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Singletons\PersistentSingleton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Singletons\Singleton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\StateMachine\MMStateMachine.cs" />
+     <Compile Include="Assets\LightningBolt\LightningBoltScript.cs" />
+     <Compile Include="Assets\Scripts\SpawnerManager.cs" />
      <None Include="Assets\InfiniteRunnerEngine\MMInterface\Common\Shaders\GreyScale.shader" />
+     <None Include="Assets\LightningBolt\Readme.txt" />
      <None Include="Assets\InfiniteRunnerEngine\Demos\SkyTheory\Models\Materials\MoreMountainsCelShading.shader" />
      <None Include="Assets\InfiniteRunnerEngine\README.txt" />
      <None Include="Assets\Shaders\CustomBlend2Textures.shader" />

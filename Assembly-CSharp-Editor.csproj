@@ -60,6 +60,7 @@
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Icons\Editor\ManagerIconEditor.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\ObjectBounds\Editor\ObjectBoundsEditor.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Particles\Editor\MMTrailRendererSortingLayerEditor.cs" />
+     <Compile Include="Assets\LightningBolt\Editor\LightningBoltEditor.cs" />
  <Reference Include="UnityEditor.TestRunner">
  <HintPath>/Users/marcovidaurre/Work/PanterDashFinal/Library/ScriptAssemblies/UnityEditor.TestRunner.dll</HintPath>
  </Reference>

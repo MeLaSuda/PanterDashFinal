@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 93981719343039368}
   - component: {fileID: 8652146023569374338}
   - component: {fileID: 5266284066692111645}
-  - component: {fileID: 378994949017900259}
   - component: {fileID: 8690664312799081276}
   m_Layer: 8
   m_Name: Platform
@@ -144,22 +143,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1eac7cbe197dc794dbaed99e0565d2de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &378994949017900259
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8007231768440425504}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4a6617bb2a239047a2242ac9b1cc531, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Speed: 5
-  Acceleration: 0
-  Direction: {x: -1, y: 0, z: 0}
-  DirectionCanBeChangedBySpawner: 1
 --- !u!114 &8690664312799081276
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -44,9 +44,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6733ca52c3fdb5843abc7ba0ed3608c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MinimumSize: {x: 1, y: 1, z: 1}
-  MaximumSize: {x: 3, y: 2, z: 3}
-  PreserveRatio: 0
+  MinimumSize: {x: 0.5, y: 0.5, z: 0}
+  MaximumSize: {x: 1, y: 1, z: 0}
+  PreserveRatio: 1
   MinimumRotation: {x: 0, y: 0, z: 0}
   MaximumRotation: {x: 0, y: 0, z: 0}
   Spawning: 1
@@ -55,10 +55,10 @@ MonoBehaviour:
   GapOrigin: 0
   MinimumGap: {x: 3, y: -4, z: 0}
   MaximumGap: {x: 12, y: 4, z: 0}
-  MinimumYClamp: -4
-  MaximumYClamp: 4
-  MinimumZClamp: -4
-  MaximumZClamp: 4
+  MinimumYClamp: 1.2
+  MaximumYClamp: 0.5
+  MinimumZClamp: 0
+  MaximumZClamp: 0
   SpawnRotatedToDirection: 1
 --- !u!114 &4076569742521931575
 MonoBehaviour:
@@ -74,7 +74,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   MutualizeWaitingPools: 0
   NestWaitingPool: 1
-  GameObjectToPool: {fileID: 8007231768440425504, guid: c09e5aa291c2f4252b5eac811af0307a,
+  GameObjectToPool: {fileID: 3354441157617887268, guid: 6c059a01af401458896c57a324a10175,
     type: 3}
   PoolSize: 20
   PoolCanExpand: 1

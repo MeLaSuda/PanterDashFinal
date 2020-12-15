@@ -124,7 +124,7 @@ MonoBehaviour:
   GroundDistanceTolerance: 0.1
   _grounded: 0
   JumpForce: 1
-  FlyForce: 0.25
+  FlyForce: 0.4
   NumberOfJumpsAllowed: 1
   CooldownBetweenJumps: 0
   JumpsAllowedWhenGroundedOnly: 1
