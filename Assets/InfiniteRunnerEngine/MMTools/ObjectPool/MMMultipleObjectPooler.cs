@@ -39,6 +39,7 @@ namespace MoreMountains.Tools
 
 		/// the actual object pool
 		protected List<GameObject> _pooledGameObjects;
+		public List<GameObject> pooledGameObjects;
 		protected List<GameObject> _pooledGameObjectsOriginalOrder;
 		protected List<MMMultipleObjectPoolerObject> _randomizedPool;
 		protected string _lastPooledObjectName;
