@@ -28,6 +28,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
+      propertyPath: m_Layer
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 4002576791048596, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

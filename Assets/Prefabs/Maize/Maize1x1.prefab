@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8324481904215599251}
   - component: {fileID: 417057371695020681}
   - component: {fileID: 4251669266700976081}
-  m_Layer: 0
+  m_Layer: 13
   m_Name: Maize1x1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -175,6 +175,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9061829807693389283, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}

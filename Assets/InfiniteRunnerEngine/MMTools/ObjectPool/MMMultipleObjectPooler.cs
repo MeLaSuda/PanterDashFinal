@@ -39,6 +39,7 @@ namespace MoreMountains.Tools
 
 		/// the actual object pool
 		protected List<GameObject> _pooledGameObjects;
+		[HideInInspector]
 		public List<GameObject> pooledGameObjects;
 		protected List<GameObject> _pooledGameObjectsOriginalOrder;
 		protected List<MMMultipleObjectPoolerObject> _randomizedPool;
@@ -164,6 +165,7 @@ namespace MoreMountains.Tools
 				newGameObject.transform.SetParent(_waitingPool.transform);	
 			}
 			newGameObject.name=typeOfObject.name;
+			pooledGameObjects.Add(newGameObject);
 			_pooledGameObjects.Add(newGameObject);	
 			return newGameObject;
 		}

@@ -194,6 +194,7 @@
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Singletons\Singleton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\StateMachine\MMStateMachine.cs" />
      <Compile Include="Assets\LightningBolt\LightningBoltScript.cs" />
+     <Compile Include="Assets\Scripts\RegisterSpawnEvent.cs" />
      <Compile Include="Assets\Scripts\SpawnerManager.cs" />
      <None Include="Assets\InfiniteRunnerEngine\MMInterface\Common\Shaders\GreyScale.shader" />
      <None Include="Assets\LightningBolt\Readme.txt" />

@@ -78,7 +78,8 @@ MonoBehaviour:
   - GameObjectToPool: {fileID: 5772705656346572160, guid: 105fd4f6621884d22a78ac08d1ea973d,
       type: 3}
     PoolSize: 10
-    PoolCanExpand: 1
+    PoolCanExpand: 0
     Enabled: 1
   PoolingMethod: 0
   CanPoolSameObjectTwice: 1
+  pooledGameObjects: []
