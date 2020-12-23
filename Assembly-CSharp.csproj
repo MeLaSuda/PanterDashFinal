@@ -92,6 +92,7 @@
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\OutOfBoundsRecycle.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\Spawner.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\TimedSpawner.cs" />
+     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\TimedSpawnerPlayerPos.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Demos\BackwardsDragon\Scripts\Dragon.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Demos\Downhill\Scripts\HillRider.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Demos\Downhill\Scripts\StickToHill.cs" />

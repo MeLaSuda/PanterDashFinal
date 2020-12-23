@@ -48,6 +48,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		public virtual GameObject Spawn(Vector3 spawnPosition,bool triggerObjectActivation=true)
 		{
+
 			// if the spawner can only spawn while the game is in progress, we wait until we're in that state
 	        if (OnlySpawnWhileGameInProgress)
 	        {
@@ -65,6 +66,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			
 	        /// we get the next object in the pool and make sure it's not null
 	        GameObject nextGameObject = _objectPooler.GetPooledGameObject();
+
 			if (nextGameObject==null)
             {
                 return null;

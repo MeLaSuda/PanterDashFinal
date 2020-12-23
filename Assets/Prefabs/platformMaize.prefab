@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2564409747710968083}
   - component: {fileID: 6454044089107234802}
   m_Layer: 0
-  m_Name: PlatformMaize
+  m_Name: platformMaize
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -661,6 +661,21 @@ PrefabInstance:
     - target: {fileID: 2478832022806233627, guid: c09e5aa291c2f4252b5eac811af0307a,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2478832022806233627, guid: c09e5aa291c2f4252b5eac811af0307a,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2478832022806233627, guid: c09e5aa291c2f4252b5eac811af0307a,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2478832022806233627, guid: c09e5aa291c2f4252b5eac811af0307a,
+        type: 3}
+      propertyPath: m_LocalScale.z
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 378994949017900259, guid: c09e5aa291c2f4252b5eac811af0307a,
