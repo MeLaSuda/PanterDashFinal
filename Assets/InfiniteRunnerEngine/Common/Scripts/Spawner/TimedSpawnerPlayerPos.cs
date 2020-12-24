@@ -76,8 +76,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if(spawnPosition.y < 0.25f)
 				spawnPosition.y = 0.25f;
 
-			Debug.Log("Start time " + Time.time);
-			StartCoroutine("TrackPlayerYPos");
 	        Spawn (spawnPosition);
 			
 			// we schedule the next random spawn time
@@ -95,12 +93,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		}
 
 		// 
-		IEnumerator TrackPlayerYPos()
-		{
-			yield return new WaitForSeconds(2);
-			print("Tracking player pos Y " + _playerTransform.position.y);
-			Debug.Log("End time " + Time.time);
 
-		}
 	}
 }
