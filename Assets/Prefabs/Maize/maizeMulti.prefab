@@ -79,7 +79,7 @@ PrefabInstance:
     - target: {fileID: 212348600130446836, guid: 9d64b3186a0e54646b23a0a8d17058fb,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6129129152125384685, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}

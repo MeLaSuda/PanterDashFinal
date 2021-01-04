@@ -212,6 +212,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6187173439415455584, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2358103563323545951, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
 --- !u!4 &7545798632921460606 stripped
@@ -290,6 +310,26 @@ PrefabInstance:
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6187173439415455584, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2358103563323545951, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
