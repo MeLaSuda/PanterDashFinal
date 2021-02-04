@@ -9,6 +9,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 	/// </summary>
 	public class MovingObject : MonoBehaviour 
 	{
+
+		// User Inputs
+		public bool moveInY = false;
+		// Declare the float to use with the animation curve
+		private float curveDeltaTime = 0.0f;
+    	[SerializeField] AnimationCurve animationCurve;
+
 		/// the speed of the object (relative to the level's speed)
 		public float Speed=0;
 		/// the acceleration of the object over time. Starts accelerating on enable.
@@ -22,7 +29,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    
 	    protected Vector3 _movement;
 	    protected float _initialSpeed;
-
+		protected float _initialYPos;
 	    /// <summary>
 		/// On awake, we store the initial speed of the object 
 	    /// </summary>
@@ -37,13 +44,19 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected virtual void OnEnable()
 		{
 	        Speed = _initialSpeed;
+			_initialYPos = this.transform.position.y;
 	    }
 		
 		// On update(), we move the object based on the level's speed and the object's speed, and apply acceleration
 		protected virtual void Update ()
 		{
-	    	Move();
-			//MMDebug.DebugLogTime (this.name+"movement : " + _movement);
+			if(moveInY)
+			{
+				// Call evaluate on that time   
+				curveDeltaTime = Time.deltaTime;   
+				Direction.y = animationCurve.Evaluate(curveDeltaTime);   
+			}
+			Move();
 	    }
 
 	    public virtual void Move()
@@ -57,7 +70,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 				_movement = Direction * (Speed / 10) * LevelManager.Instance.Speed * Time.deltaTime;
 			}
 			transform.Translate(_movement,Space.World);
-			//MMDebug.DebugLogTime (this.name+"movement : " + _movement);
 			// We apply the acceleration to increase the speed
 			Speed += Acceleration * Time.deltaTime;
 	    }

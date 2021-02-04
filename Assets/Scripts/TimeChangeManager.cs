@@ -20,25 +20,19 @@ public class TimeChangeManager : MonoBehaviour
     public Texture midTexture;
     public Texture twilightTexture;
     public Texture eveTexture;
-    float textureFloat = 0.0f;
-    float trigger  = 0.0f;
-    bool triggerChange;
-
 
     void Start()
     {
         textureObject = this.gameObject;
         _currentTimeOfDay = TIME_OF_DAY.DAWN;
-	    InvokeRepeating("ChangeTime",5,5);
+	    InvokeRepeating("ChangeTime",30,30);
 
     }
 
     void ChangeTime()
     {
-        
-
         ChangeTexture(_currentTimeOfDay);
-	    Blend();
+	    StartCoroutine(Blend(8.0f));
         if(_currentTimeOfDay == TIME_OF_DAY.DAWN)
             _currentTimeOfDay = TIME_OF_DAY.MORN;
         else if(_currentTimeOfDay == TIME_OF_DAY.MORN)
@@ -53,32 +47,26 @@ public class TimeChangeManager : MonoBehaviour
 
     }
 
-    void Blend()
+    IEnumerator Blend(float duration)
     {
-        if(triggerChange)
-        {
+        float time = 0;
+        float startValue = Mathf.Round(textureObject.GetComponent<SpriteRenderer>().material.GetFloat( "_Blend"));
+        float targetValue ;
 
-            while(trigger >= 0.0f)
-            {
-                trigger = trigger - 0.001f;
-                textureObject.GetComponent<SpriteRenderer>().material.SetFloat( "_Blend", Mathf.Clamp(trigger, 0.0f, 1.0f) );
-            }
-            trigger = 0.0f;
-            triggerChange = false;
-        }
-        
+        if(startValue == 1.0)
+            targetValue = 0.0f;
         else
+            targetValue = 1.0f;
+
+        while(time < duration)
         {
-            while(trigger <= 1.0f)
-            {
-                trigger = trigger + 0.001f;
-                textureObject.GetComponent<SpriteRenderer>().material.SetFloat( "_Blend", Mathf.Clamp(trigger, 0.0f, 1.0f ) );    
-            }
-            trigger = 1.0f;
-            triggerChange = true;
+            textureObject.GetComponent<SpriteRenderer>().material.SetFloat( "_Blend", Mathf.Lerp(startValue, targetValue, time / duration) );
+            time += Time.deltaTime;
+            yield return null;
         }
         
     }
+
     void ChangeTexture(TIME_OF_DAY tod) 
     {
 

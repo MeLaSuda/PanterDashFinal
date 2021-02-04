@@ -138,7 +138,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if (PointsText==null)
 				return;
 
-			PointsText.text=GameManager.Instance.Points.ToString("000 000 000");	
+			PointsText.text=GameManager.Instance.Points.ToString("000 000 000");
 		}
 		
 		/// <summary>

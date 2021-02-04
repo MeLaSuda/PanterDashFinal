@@ -1,0 +1,300 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &3063365710458285483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9117782194269116950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89a8cfe26a3a99741ab5f196acf474a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DestroyDistanceBehindBounds: 5
+--- !u!114 &6279185321621968183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9117782194269116950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72de0b0360096ea41a18d17864ecb963, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  BoundsBasedOn: 1
+  LifeTime: 0
+  OverideSpawnerScale: 0
+--- !u!1001 &4378943003400973918
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4777756181633397832, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_Name
+      value: RobotBirdFullyLoaded
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397832, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397834, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4777756181633397835, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_SortingOrder
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: Speed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: moveInY
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: amplitude
+      value: 0.005
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: frequency
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: Acceleration
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: floatStrength
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: floatSpeed
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: floatHeight
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[0].tangentMode
+      value: 136
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].time
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].value
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].tangentMode
+      value: 136
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[0].inSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[0].outSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].inSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].outSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].time
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].inSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].outSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[3].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[3].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_PostInfinity
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[3].inSlope
+      value: 0.5660368
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[3].outSlope
+      value: 0.5660368
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[3].inWeight
+      value: 0.17012334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[3].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: -4213355724362909365, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: animationCurve.m_Curve.Array.data[2].tangentMode
+      value: 136
+      objectReference: {fileID: 0}
+    - target: {fileID: 7094302648065375598, guid: ba5675477205c4cf0a15693936a07c74,
+        type: 3}
+      propertyPath: m_BodyType
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ba5675477205c4cf0a15693936a07c74, type: 3}
+--- !u!1 &9117782194269116950 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4777756181633397832, guid: ba5675477205c4cf0a15693936a07c74,
+    type: 3}
+  m_PrefabInstance: {fileID: 4378943003400973918}
+  m_PrefabAsset: {fileID: 0}

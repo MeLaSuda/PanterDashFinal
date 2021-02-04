@@ -81,6 +81,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4a6617bb2a239047a2242ac9b1cc531, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  moveInY: 0
+  amplitude: 0.5
+  frequency: 1
   Speed: 2
   Acceleration: 0
   Direction: {x: -1, y: 0, z: 0}
@@ -149,11 +152,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (14)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -230,11 +228,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (23)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -309,11 +302,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (25)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -390,11 +378,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (27)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -469,11 +452,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (20)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -550,11 +528,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (10)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -629,11 +602,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -710,11 +678,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (5)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -789,11 +752,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (28)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -870,11 +828,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (19)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -949,11 +902,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (4)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1030,11 +978,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (34)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1109,11 +1052,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (31)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1190,11 +1128,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (16)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1269,11 +1202,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (33)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1350,11 +1278,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (12)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1429,11 +1352,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (32)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1510,11 +1428,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (7)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1589,11 +1502,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (22)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1670,11 +1578,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (21)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1749,11 +1652,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (6)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1830,11 +1728,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (30)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1909,11 +1802,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (18)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1990,11 +1878,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (24)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2069,11 +1952,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (26)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2150,11 +2028,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2229,11 +2102,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (13)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2310,11 +2178,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (9)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2389,11 +2252,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (3)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2470,11 +2328,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (15)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2549,11 +2402,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2630,11 +2478,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (8)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2709,11 +2552,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (29)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2790,11 +2628,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: maizeMulti (11)
       objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -2869,11 +2702,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: maizeMulti (17)
-      objectReference: {fileID: 0}
-    - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
-        type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}

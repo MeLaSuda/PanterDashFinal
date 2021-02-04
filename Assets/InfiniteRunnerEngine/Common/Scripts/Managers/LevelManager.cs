@@ -110,7 +110,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        _savedPoints =GameManager.Instance.Points;
 			_started = DateTime.UtcNow;
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.BeforeGameStart);
-	        //__GameManager.Instance.SetPointsPerSecond(PointsPerSecond);
+	        GameManager.Instance.SetPointsPerSecond(PointsPerSecond);
 
 	        if (GUIManager.Instance != null) 
 	        { 

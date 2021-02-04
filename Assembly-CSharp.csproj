@@ -195,6 +195,7 @@
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Singletons\Singleton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\StateMachine\MMStateMachine.cs" />
      <Compile Include="Assets\LightningBolt\LightningBoltScript.cs" />
+     <Compile Include="Assets\Scripts\ActivateGameObjects.cs" />
      <Compile Include="Assets\Scripts\Lerp2D.cs" />
      <Compile Include="Assets\Scripts\RegisterSpawnEvent.cs" />
      <Compile Include="Assets\Scripts\SpawnerManager.cs" />

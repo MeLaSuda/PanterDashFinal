@@ -47,7 +47,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected virtual void Start () 
 		{
 			/// we get the object pooler component
-			_objectPooler = GetComponent<MMObjectPooler> ();	
+			_objectPooler = GetComponent<MMObjectPooler> ();
 		}
 
 	    /// <summary>

@@ -105,7 +105,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	            {
 	                AddPoints(_pointsPerSecond / 100);
 	            }
-	            yield return new WaitForSeconds(0.01f);
+	            yield return new WaitForSeconds(0.0f);
 	        }
 	    }
 		

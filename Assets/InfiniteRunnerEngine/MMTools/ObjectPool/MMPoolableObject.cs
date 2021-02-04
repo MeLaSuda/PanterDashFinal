@@ -11,11 +11,16 @@ namespace MoreMountains.Tools
 	/// </summary>
 	public class MMPoolableObject : MMObjectBounds 
 	{
+
+
 		public delegate void Events();
 		public event Events OnSpawnComplete;
 
 		/// The life time, in seconds, of the object. If set to 0 it'll live forever, if set to any positive value it'll be set inactive after that time.
 		public float LifeTime = 0f;
+
+		/// override the spawner scale
+		public bool OverideSpawnerScale = false;
 
 		/// <summary>
 		/// Turns the instance inactive, in order to eventually reuse it.
@@ -30,7 +35,6 @@ namespace MoreMountains.Tools
 		/// </summary>
 		protected virtual void Update()
 		{
-
 		}
 
 		/// <summary>

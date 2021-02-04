@@ -72,7 +72,8 @@ namespace MoreMountains.InfiniteRunnerEngine
                 return null;
             }
 
-	        /// we rescale the object
+	        /// we rescale the object but check the override first
+			
 			Vector3 newScale;
 	        if (!PreserveRatio)
 	        {
@@ -80,7 +81,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 			}
 			else
 			{
-				newScale = Vector3.one * UnityEngine.Random.Range (MinimumSize.x, MaximumSize.x);
+				
+				if(!nextGameObject.GetComponent<MMPoolableObject>().OverideSpawnerScale)
+					newScale = Vector3.one * UnityEngine.Random.Range (MinimumSize.x, MaximumSize.x);
+				else
+				{
+					newScale = new Vector3(1,1,1);
+				}
 			}
 			nextGameObject.transform.localScale = newScale;		
 			
