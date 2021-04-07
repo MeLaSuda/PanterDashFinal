@@ -89,8 +89,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveInY: 0
-  amplitude: 0.5
-  frequency: 1
+  animationCurve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
   Speed: 2
   Acceleration: 0
   Direction: {x: -1, y: 0, z: 0}
