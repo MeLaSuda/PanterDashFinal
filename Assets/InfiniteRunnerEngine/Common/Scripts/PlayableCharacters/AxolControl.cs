@@ -7,8 +7,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 	public class AxolControl : PlayableCharacter 
 	{
 		/// the vertical force applied to the character when jumping
-		public float JumpForce = 20f;
-		public float FlyForce = 20f;
+		public float JumpForce = 50f;
+		public float FlyForce = 50f;
 
 		/// the number of jumps allowed
 		public int NumberOfJumpsAllowed=2;
@@ -44,8 +44,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 			_numberOfJumpsLeft = NumberOfJumpsAllowed;
 		}
 
-
-
 		/// <summary>
 		/// Updates all mecanim animators.
 		/// </summary>
@@ -78,11 +76,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 				return;
 	        }
 
-			_flying=true;
-			ApplyFlyForce();
-
 			// Use this if you want to seperate jumping from flying
-			/*
+			
 			if(Time.time - _startPressTime > flyAfterTime)
 			{
 				_flying = true;
@@ -92,7 +87,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 			{
 				Jump();
 			}
-			*/
+
+			// Use this if you DO NOT want to seperate jumping from flying
+			//_flying=true;
+			//ApplyFlyForce();
+
+
+			
 		}
 		
 		/// <summary>
@@ -102,7 +103,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		{
 			// we send our various states to the animator.      
 			UpdateAllMecanimAnimators ();		
-
 			// we determine the distance between the ground and the Jumper
 			ComputeDistanceToTheGround();
 			// if we're supposed to reset the player's position, we lerp its position to its initial position
