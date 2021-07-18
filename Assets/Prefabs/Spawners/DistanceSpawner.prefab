@@ -9,8 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5894131041966572782}
-  - component: {fileID: 5894131041966572783}
-  - component: {fileID: 5526419404039638977}
+  - component: {fileID: 3451417509292342607}
+  - component: {fileID: 4464767181834868910}
   m_Layer: 0
   m_Name: DistanceSpawner
   m_TagString: Untagged
@@ -32,7 +32,7 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5894131041966572783
+--- !u!114 &3451417509292342607
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -41,7 +41,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 5894131041966572780}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6733ca52c3fdb5843abc7ba0ed3608c2, type: 3}
+  m_Script: {fileID: 11500000, guid: 2f621f7f1075c49e49d1ad9ad06f2c7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   MinimumSize: {x: 1, y: 1, z: 1}
@@ -60,7 +60,7 @@ MonoBehaviour:
   MinimumZClamp: 0
   MaximumZClamp: 0
   SpawnRotatedToDirection: 1
---- !u!114 &5526419404039638977
+--- !u!114 &4464767181834868910
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -75,11 +75,10 @@ MonoBehaviour:
   MutualizeWaitingPools: 0
   NestWaitingPool: 1
   Pool:
-  - GameObjectToPool: {fileID: 5772705656346572160, guid: 105fd4f6621884d22a78ac08d1ea973d,
-      type: 3}
+  - GameObjectToPool: {fileID: 0}
     PoolSize: 0
     PoolCanExpand: 0
     Enabled: 0
-  PoolingMethod: 0
+  PoolingMethod: 3
   CanPoolSameObjectTwice: 1
   pooledGameObjects: []

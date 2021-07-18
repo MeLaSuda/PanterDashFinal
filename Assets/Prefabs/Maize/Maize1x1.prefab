@@ -112,6 +112,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   DestroyDistanceBehindBounds: 5
+--- !u!114 &305730653022514314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 220755739393854798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3ca885510b067a438f5ab258079a6ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShouldReactivate: 1
 --- !u!1001 &9081788109343456055
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -191,6 +204,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+--- !u!1 &220755739393854798 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+    type: 3}
+  m_PrefabInstance: {fileID: 9081788109343456055}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &223189429096387986 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,

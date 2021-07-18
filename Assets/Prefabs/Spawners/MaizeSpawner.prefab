@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &347634693658942984
+--- !u!1 &5702729563218886513
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,65 +8,65 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 347634693658942986}
-  - component: {fileID: 347634693658942987}
-  - component: {fileID: 8204515270834629905}
+  - component: {fileID: 5702729563218886515}
+  - component: {fileID: 3534735642148472530}
+  - component: {fileID: 2530469653702255411}
   m_Layer: 0
-  m_Name: MaizeDistSpawner
+  m_Name: MaizeSpawner
   m_TagString: Untagged
   m_Icon: {fileID: -964228994112308473, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &347634693658942986
+--- !u!4 &5702729563218886515
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 347634693658942984}
+  m_GameObject: {fileID: 5702729563218886513}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14.88, y: 4.6, z: 0}
+  m_LocalPosition: {x: 30, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &347634693658942987
+--- !u!114 &3534735642148472530
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 347634693658942984}
+  m_GameObject: {fileID: 5702729563218886513}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6733ca52c3fdb5843abc7ba0ed3608c2, type: 3}
+  m_Script: {fileID: 11500000, guid: 2f621f7f1075c49e49d1ad9ad06f2c7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MinimumSize: {x: 1, y: 1, z: 0}
-  MaximumSize: {x: 1, y: 1, z: 0}
-  PreserveRatio: 1
+  MinimumSize: {x: 1, y: 1, z: 1}
+  MaximumSize: {x: 1, y: 1, z: 1}
+  PreserveRatio: 0
   MinimumRotation: {x: 0, y: 0, z: 0}
   MaximumRotation: {x: 0, y: 0, z: 0}
   Spawning: 1
   OnlySpawnWhileGameInProgress: 1
-  InitialDelay: 2.5
-  GapOrigin: 1
-  MinimumGap: {x: 0, y: 0, z: 0}
-  MaximumGap: {x: 0, y: 0, z: 0}
+  InitialDelay: 0
+  GapOrigin: 0
+  MinimumGap: {x: 1, y: 1, z: 1}
+  MaximumGap: {x: 1, y: 1, z: 1}
   MinimumYClamp: 0
   MaximumYClamp: 0
   MinimumZClamp: 0
   MaximumZClamp: 0
   SpawnRotatedToDirection: 1
---- !u!114 &8204515270834629905
+--- !u!114 &2530469653702255411
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 347634693658942984}
+  m_GameObject: {fileID: 5702729563218886513}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 73098ca8f002adc4f9debdbe47a78c9a, type: 3}
@@ -75,7 +75,7 @@ MonoBehaviour:
   MutualizeWaitingPools: 0
   NestWaitingPool: 1
   Pool:
-  - GameObjectToPool: {fileID: 5772705656346572160, guid: 105fd4f6621884d22a78ac08d1ea973d,
+  - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
       type: 3}
     PoolSize: 10
     PoolCanExpand: 0

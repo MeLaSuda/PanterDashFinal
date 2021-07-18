@@ -123,8 +123,8 @@ MonoBehaviour:
   ResetPositionSpeed: 0.5
   GroundDistanceTolerance: 0.1
   _grounded: 0
-  JumpForce: 1
-  FlyForce: 0.4
+  JumpForce: 5
+  FlyForce: 1.5
   NumberOfJumpsAllowed: 1
   CooldownBetweenJumps: 0
   JumpsAllowedWhenGroundedOnly: 1

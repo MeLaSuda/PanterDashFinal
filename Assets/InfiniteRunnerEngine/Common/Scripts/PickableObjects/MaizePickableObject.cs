@@ -15,7 +15,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected override void ObjectPicked()
 		{		
 			// We pass the specified amount of points to the game manager
-			//GameManager.Instance.AddPoints(PointsToAdd);
+			GameManager.Instance.AddPoints(PointsToAdd);
 
 		}
 		

@@ -111,7 +111,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			_started = DateTime.UtcNow;
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.BeforeGameStart);
 	        GameManager.Instance.SetPointsPerSecond(PointsPerSecond);
-
+			GameManager.Instance.SetMetersPerSecond(DistanceTraveled);
 	        if (GUIManager.Instance != null) 
 	        { 
 				// set the level name in the GUI
@@ -178,7 +178,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public virtual void LevelStart()
 	    {
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
-			GameManager.Instance.AutoIncrementScore(true);
+			//GameManager.Instance.AutoIncrementScore(true);
+			GameManager.Instance.AutoIncrementDistance(true);
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
 			_axolControl.Run();
 	    }

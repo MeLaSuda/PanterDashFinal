@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
 using System;
 using MoreMountains.Tools;
@@ -18,9 +18,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public bool PreserveRatio=false;
 		[Space(10)]	
 		[Header("Rotation")]
-		/// the minimum size of a spawned object
+		/// the minimum rotation of a spawned object
 		public Vector3 MinimumRotation ;
-		/// the maximum size of a spawned object
+		/// the maximum rotation of a spawned object
 		public Vector3 MaximumRotation ;
 		[Space(10)]	
 		[Header("When can it spawn?")]
