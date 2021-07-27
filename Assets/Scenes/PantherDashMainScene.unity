@@ -661,7 +661,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 22452170, guid: 8b1d1328ec81f07408bd9ef50552cd0e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -25.900024
+      value: -25.899902
       objectReference: {fileID: 0}
     - target: {fileID: 22418490, guid: 8b1d1328ec81f07408bd9ef50552cd0e, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -941,31 +941,6 @@ PrefabInstance:
     - target: {fileID: 8647169820349068442, guid: 5f99ba17e09034db8adf246ecc572d28,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3896128547959454607, guid: 5f99ba17e09034db8adf246ecc572d28,
-        type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1271371825760944356, guid: 5f99ba17e09034db8adf246ecc572d28,
-        type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7230466011224677919, guid: 5f99ba17e09034db8adf246ecc572d28,
-        type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 959933543397163149, guid: 5f99ba17e09034db8adf246ecc572d28,
-        type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2261955254760593985, guid: 5f99ba17e09034db8adf246ecc572d28,
-        type: 3}
-      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
