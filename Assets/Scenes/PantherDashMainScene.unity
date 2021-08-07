@@ -437,7 +437,7 @@ MonoBehaviour:
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
     GateFit: 0
-    m_SensorSize: {x: 1.7777778, y: 1}
+    m_SensorSize: {x: 1.3333334, y: 1}
   m_Transitions:
     m_BlendHint: 0
     m_InheritPosition: 0
@@ -1425,12 +1425,23 @@ PrefabInstance:
     - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
         type: 3}
       propertyPath: Pool.Array.data[0].PoolSize
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
         type: 3}
       propertyPath: Pool.Array.data[0].PoolCanExpand
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
+        type: 3}
+      propertyPath: Pool.Array.data[0].GameObjectToPool
+      value: 
+      objectReference: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
+        type: 3}
+    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
+        type: 3}
+      propertyPath: Pool.Array.data[0].Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 35bd5f041cf0f4d4ea51c85c772058ea, type: 3}
