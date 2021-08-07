@@ -13,11 +13,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
       propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
-      propertyPath: m_Layer
-      value: 13
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4002576791048596, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -63,13 +59,5 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 212348600130446836, guid: 9d64b3186a0e54646b23a0a8d17058fb,
-        type: 3}
-      propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 6129129152125384685, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
-    - {fileID: 9083459434462829568, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
-    - {fileID: 6438414766813218045, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}
+    m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9d64b3186a0e54646b23a0a8d17058fb, type: 3}

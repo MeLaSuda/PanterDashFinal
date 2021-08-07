@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 8446889489940207292}
   - component: {fileID: 1213724664126921342}
   - component: {fileID: 6165543613127034738}
-  - component: {fileID: 2938226965444559781}
+  - component: {fileID: 8612268887707895875}
   m_Layer: 0
-  m_Name: maize_7x5
+  m_Name: Maize7x5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -133,7 +133,7 @@ MonoBehaviour:
   BoundsBasedOn: 1
   LifeTime: 0
   OverideSpawnerScale: 0
---- !u!114 &2938226965444559781
+--- !u!114 &8612268887707895875
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -161,7 +161,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -218,7 +218,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &8980035061798137504 stripped
 Transform:
@@ -241,7 +248,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -298,7 +305,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &8018207046860817693 stripped
 Transform:
@@ -321,7 +335,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -378,7 +392,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &7930521044635454075 stripped
 Transform:
@@ -401,7 +422,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -458,7 +479,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &7291985935195663048 stripped
 Transform:
@@ -481,7 +509,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -538,7 +566,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &7275646800923372147 stripped
 Transform:
@@ -561,7 +596,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -618,7 +653,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &7438959775869057877 stripped
 Transform:
@@ -641,7 +683,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -698,7 +740,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &7076134447809384747 stripped
 Transform:
@@ -721,7 +770,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -778,7 +827,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &7096605227814664980 stripped
 Transform:
@@ -801,7 +857,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -858,7 +914,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &5531679243668982449 stripped
 Transform:
@@ -881,7 +944,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -938,7 +1001,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &5301772366518162435 stripped
 Transform:
@@ -961,7 +1031,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1018,7 +1088,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &5369270372130642411 stripped
 Transform:
@@ -1041,7 +1118,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1098,7 +1175,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &5185937381115683820 stripped
 Transform:
@@ -1121,7 +1205,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1178,7 +1262,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &4714775460024122294 stripped
 Transform:
@@ -1201,7 +1292,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1258,7 +1349,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &4791264837202811183 stripped
 Transform:
@@ -1281,7 +1379,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1338,7 +1436,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &4603776421636796439 stripped
 Transform:
@@ -1361,7 +1466,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1418,7 +1523,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &4079704313321239413 stripped
 Transform:
@@ -1441,7 +1553,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1498,7 +1610,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3831674393894244227 stripped
 Transform:
@@ -1521,7 +1640,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1578,7 +1697,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3904502094746849122 stripped
 Transform:
@@ -1601,7 +1727,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1658,7 +1784,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3709317150991202040 stripped
 Transform:
@@ -1681,7 +1814,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1738,7 +1871,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3710831883790654177 stripped
 Transform:
@@ -1761,7 +1901,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1818,7 +1958,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3641389376036660604 stripped
 Transform:
@@ -1841,7 +1988,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1898,7 +2045,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3296457129568515738 stripped
 Transform:
@@ -1921,7 +2075,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -1978,7 +2132,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &3163691393487545960 stripped
 Transform:
@@ -2001,7 +2162,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2058,7 +2219,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &2438578687251296132 stripped
 Transform:
@@ -2081,7 +2249,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2138,7 +2306,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &2367090439356644595 stripped
 Transform:
@@ -2161,7 +2336,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2218,7 +2393,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &2107420924572167993 stripped
 Transform:
@@ -2241,7 +2423,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2298,7 +2480,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &2230245759256961756 stripped
 Transform:
@@ -2321,7 +2510,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2378,7 +2567,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &1781732069375040479 stripped
 Transform:
@@ -2401,7 +2597,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2458,7 +2654,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &1553846658855695295 stripped
 Transform:
@@ -2481,7 +2684,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2538,7 +2741,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &1454974608852018482 stripped
 Transform:
@@ -2561,7 +2771,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2618,7 +2828,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &692921679105637552 stripped
 Transform:
@@ -2641,7 +2858,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2698,7 +2915,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &581507273277477190 stripped
 Transform:
@@ -2721,7 +2945,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2778,7 +3002,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &404669579509523981 stripped
 Transform:
@@ -2801,7 +3032,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2858,7 +3089,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &353628328463392547 stripped
 Transform:
@@ -2881,7 +3119,7 @@ PrefabInstance:
     - target: {fileID: 9014154799162816121, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9011724507045555877, guid: 4f65690ad88bb4db9b53d44c34569d0a,
         type: 3}
@@ -2938,7 +3176,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6592090926145398624, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
+    - {fileID: 2678238548422078315, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 4f65690ad88bb4db9b53d44c34569d0a, type: 3}
 --- !u!4 &214632252206345384 stripped
 Transform:

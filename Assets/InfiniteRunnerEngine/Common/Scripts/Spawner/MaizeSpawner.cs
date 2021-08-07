@@ -8,8 +8,6 @@ namespace MoreMountains.InfiniteRunnerEngine
     
     public class MaizeSpawner : DistanceSpawner
     {
-            private Transform _newPosition;
-
-
+            private Transform newPosition;
     }
 }
