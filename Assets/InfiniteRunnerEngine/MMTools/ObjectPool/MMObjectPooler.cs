@@ -18,6 +18,7 @@ namespace MoreMountains.Tools
 		/// if this is true, all waiting and active objects will be regrouped under an empty game object. Otherwise they'll just be at top level in the hierarchy
 		public bool NestWaitingPool = true;
 
+		public bool poolSizeReached;
 		/// this object is just used to group the pooled objects
 		protected GameObject _waitingPool = null;
 
@@ -85,5 +86,11 @@ namespace MoreMountains.Tools
 	    {
 	        return null;
 	    }
+
+		public virtual bool PoolSizeReached()
+		{
+			return poolSizeReached;
+		}
+		
 	}
 }

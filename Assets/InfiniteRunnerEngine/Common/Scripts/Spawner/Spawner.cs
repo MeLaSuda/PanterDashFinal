@@ -66,6 +66,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			
 	        /// we get the next object in the pool and make sure it's not null
 	        GameObject nextGameObject = _objectPooler.GetPooledGameObject();
+	        
 
 			if (nextGameObject==null)
             {
