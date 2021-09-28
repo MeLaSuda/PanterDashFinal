@@ -3,8 +3,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System;
 using MoreMountains.Tools;
-using Random = UnityEngine.Random;
-
 // ReSharper disable All
 
 namespace MoreMountains.InfiniteRunnerEngine
@@ -104,6 +102,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			// if the spawned object is null, we're gonna start again with a fresh spawn next time we get fresh objects.
 			if (spawnedObject==null)
 			{
+				transform.position = new Vector3(transform.position.x, 5.0f, transform.position.z);
 				_lastSpawnedTransform=null;
 				_nextSpawnDistance = UnityEngine.Random.Range(MinimumGap.x, MaximumGap.x) ;
 				return;

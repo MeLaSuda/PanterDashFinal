@@ -45,11 +45,7 @@ namespace MoreMountains.Tools
 		protected List<MMMultipleObjectPoolerObject> _randomizedPool;
 		protected string _lastPooledObjectName;
 		protected int _currentIndex=0;
-		protected int _tmp = 0;
 
-
-		
-		
 		/// <summary>
 		/// Determines the name of the object pool.
 		/// </summary>
@@ -216,25 +212,15 @@ namespace MoreMountains.Tools
 		/// <returns>The pooled game object original order.</returns>
 		protected virtual GameObject GetPooledGameObjectOriginalOrder()
 		{
-			int newIndex ;
+			int newIndex;
 			// if we've reached the end of our list, we start again from the beginning
 			if (_currentIndex>=_pooledGameObjectsOriginalOrder.Count)
 			{
 				ResetCurrentIndex ();
-
 			}
 
 			MMMultipleObjectPoolerObject searchedObject = GetPoolObject(_pooledGameObjects[_currentIndex].gameObject);
-			
-			if (_tmp >= searchedObject.PoolSize - 1)
-			{
-				_tmp = 0;
-				poolSizeReached = true;
-			}
 
-			_tmp++;
-			poolSizeReached = false;
-			
 			if (_currentIndex >= _pooledGameObjects.Count) { return null; }
 			if (!searchedObject.Enabled) { _currentIndex++; return null; }
 
