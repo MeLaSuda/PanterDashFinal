@@ -437,7 +437,7 @@ MonoBehaviour:
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
     GateFit: 0
-    m_SensorSize: {x: 1.3333334, y: 1}
+    m_SensorSize: {x: 1.7777778, y: 1}
   m_Transitions:
     m_BlendHint: 0
     m_InheritPosition: 0
@@ -1376,26 +1376,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3534735642148472530, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: MinimumGap.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3534735642148472530, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: MinimumGap.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3534735642148472530, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: MaximumGap.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3534735642148472530, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: MaximumGap.z
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
         type: 3}
       propertyPath: Pool.Array.size
@@ -1405,42 +1385,16 @@ PrefabInstance:
         type: 3}
       propertyPath: Pool.Array.data[1].GameObjectToPool
       value: 
-      objectReference: {fileID: 1046469000546130, guid: fede327670dddf440bc6f3bdebfc7a9d,
+      objectReference: {fileID: 4724205232008877994, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
     - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
         type: 3}
       propertyPath: Pool.Array.data[1].PoolSize
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: Pool.Array.data[1].Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: PoolingMethod
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: Pool.Array.data[0].PoolSize
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
         type: 3}
-      propertyPath: Pool.Array.data[0].PoolCanExpand
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: Pool.Array.data[0].GameObjectToPool
-      value: 
-      objectReference: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
-        type: 3}
-    - target: {fileID: 2530469653702255411, guid: 35bd5f041cf0f4d4ea51c85c772058ea,
-        type: 3}
-      propertyPath: Pool.Array.data[0].Enabled
+      propertyPath: Pool.Array.data[1].Enabled
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []

@@ -77,7 +77,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        }
 
 			// Use this if you want to seperate jumping from flying
-			
+			//_______________________________________________________
 			if(Time.time - _startPressTime > flyAfterTime)
 			{
 				_flying = true;
@@ -89,6 +89,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			}
 
 			// Use this if you DO NOT want to seperate jumping from flying
+			//___________________________________________________________
 			//_flying=true;
 			//ApplyFlyForce();
 

@@ -53,8 +53,8 @@ MonoBehaviour:
   OnlySpawnWhileGameInProgress: 1
   InitialDelay: 0
   GapOrigin: 0
-  MinimumGap: {x: 1, y: 1, z: 1}
-  MaximumGap: {x: 1, y: 1, z: 1}
+  MinimumGap: {x: 1, y: 0, z: 0}
+  MaximumGap: {x: 1, y: 0, z: 0}
   MinimumYClamp: 0
   MaximumYClamp: 0
   MinimumZClamp: 0
@@ -77,9 +77,9 @@ MonoBehaviour:
   Pool:
   - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
       type: 3}
-    PoolSize: 10
+    PoolSize: 20
     PoolCanExpand: 0
     Enabled: 1
-  PoolingMethod: 0
+  PoolingMethod: 1
   CanPoolSameObjectTwice: 1
   pooledGameObjects: []

@@ -82,12 +82,12 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_SortingOrder
       value: 0
@@ -271,12 +271,12 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_SortingOrder
       value: 0
@@ -365,12 +365,12 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6865825984330744320, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    - target: {fileID: 1838328149880349756, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_SortingOrder
       value: 0

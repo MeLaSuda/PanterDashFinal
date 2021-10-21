@@ -11,16 +11,16 @@ public class SpawnerManager : MonoBehaviour
     public Spawner skyMineSpawner;
     // Maize
     public Spawner maizeSpawner;
-    protected MMMultipleObjectPooler _maizeObjectPooler;
-    protected int _newMaizePos;
-    protected bool _firstMove;
 
+    
+    
     // Start is called before the first frame update
     void Start()
     {
-        _firstMove = true;
-        _maizeObjectPooler = maizeSpawner.gameObject.GetComponent(typeof(MMMultipleObjectPooler)) as MMMultipleObjectPooler;
-        StartCoroutine("MoveMaizeToRandPos");
+        if (maizeSpawner == null)
+            return;
+        
+        //__StartCoroutine("MoveMaizeToRandPos");
     }
 
     // Update is called once per frame
@@ -28,6 +28,8 @@ public class SpawnerManager : MonoBehaviour
     {
     }
 
+    
+    /*
     IEnumerator MoveMaizeToRandPos()
     {
         while(true)
@@ -47,5 +49,6 @@ public class SpawnerManager : MonoBehaviour
             }
         }
     }
+    */
     
 }
