@@ -78,6 +78,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 			// Use this if you want to seperate jumping from flying
 			//_______________________________________________________
+			/*
 			if(Time.time - _startPressTime > flyAfterTime)
 			{
 				_flying = true;
@@ -87,11 +88,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 			{
 				Jump();
 			}
-
+			*/
+			
 			// Use this if you DO NOT want to seperate jumping from flying
 			//___________________________________________________________
-			//_flying=true;
-			//ApplyFlyForce();
+			_grounded = false;
+			_flying=true;
+			ApplyFlyForce();
 
 
 			
@@ -210,6 +213,56 @@ namespace MoreMountains.InfiniteRunnerEngine
 			return true;
 		}
 		
+		protected override void ComputeDistanceToTheGround()
+		{
+			if (_rigidbodyInterface==null)
+			{
+				return;
+			}
+
+			DistanceToTheGround = -1;
+
+			if (_rigidbodyInterface.Is2D)
+			{
+				_raycastLeftOrigin = _rigidbodyInterface.ColliderBounds.min;
+				_raycastRightOrigin = _rigidbodyInterface.ColliderBounds.min;
+				_raycastRightOrigin.x = _rigidbodyInterface.ColliderBounds.max.x;
+
+				// we cast a ray to the bottom to check if we're above ground and determine the distance
+				RaycastHit2D raycastLeft = MMDebug.RayCast(_raycastLeftOrigin, Vector2.down,_distanceToTheGroundRaycastLength,1<<LayerMask.NameToLayer("Ground"),Color.gray,true);
+				if (raycastLeft)
+				{
+					DistanceToTheGround = raycastLeft.distance;
+					_ground = raycastLeft.collider.gameObject;
+				}
+				RaycastHit2D raycastRight = MMDebug.RayCast(_raycastRightOrigin, Vector2.down,_distanceToTheGroundRaycastLength,1<<LayerMask.NameToLayer("Ground"),Color.gray,true);
+				if (raycastRight)
+				{
+					if (raycastLeft)
+					{
+						if (raycastRight.distance < DistanceToTheGround)
+						{
+							DistanceToTheGround = raycastRight.distance;
+							_ground = raycastRight.collider.gameObject;		
+						}
+					}
+					else
+					{
+						DistanceToTheGround = raycastRight.distance;
+						_ground = raycastRight.collider.gameObject;								
+					}
+				}
+
+				if (!raycastLeft && !raycastRight)
+		        {
+		        	// if the raycast hasn't hit the ground, we set the distance to -1
+					DistanceToTheGround = -1;
+					_ground = null;
+		        }
+				_grounded=DetermineIfGroudedConditionsAreMet();
+			}
+		}
+
 
 		/*
 		/// <summary>

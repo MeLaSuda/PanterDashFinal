@@ -19,10 +19,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public GameObject HeartsContainer;
 	    /// the points counter
 	    public Text PointsText;
-
-		/// the points counter
-		public Text MetersText;
-
 		/// the level display
 		public Text LevelText;
 		/// the countdown at the start of a level
@@ -36,7 +32,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public virtual void Initialize()
 		{
 			RefreshPoints();
-			RefreshMetersRun();
 	        InitializeLives();
 
 			if (CountdownText != null && CountdownText.text == null)
@@ -88,7 +83,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    /// </summary>
 	    public virtual void OnGameStart()
 	    {
-	    	
 	    }
 		
 		/// <summary>
@@ -143,19 +137,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if (PointsText==null)
 				return;
 
-			PointsText.text=GameManager.Instance.Points.ToString("000 000 000");
+			PointsText.text=GameManager.Instance.Points.ToString("000 000 000");	
 		}
 		
-		/// <summary>
-		/// Sets the text to the game manager's meters run.
-		/// </summary>
-		public virtual void RefreshMetersRun()
-		{
-			if (MetersText==null)
-				return;
-
-			MetersText.text=GameManager.Instance.MetersRun.ToString("000 000 000");
-		}
 		/// <summary>
 		/// Sets the level name in the HUD
 		/// </summary>

@@ -9,8 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5702729563218886515}
-  - component: {fileID: 3534735642148472530}
   - component: {fileID: 2530469653702255411}
+  - component: {fileID: 6420742906584651922}
   m_Layer: 0
   m_Name: MaizeSpawner
   m_TagString: Untagged
@@ -32,7 +32,34 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &3534735642148472530
+--- !u!114 &2530469653702255411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5702729563218886513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73098ca8f002adc4f9debdbe47a78c9a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  MutualizeWaitingPools: 0
+  NestWaitingPool: 1
+  Pool:
+  - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
+      type: 3}
+    PoolSize: 20
+    PoolCanExpand: 0
+    Enabled: 1
+  - GameObjectToPool: {fileID: 1046469000546130, guid: fede327670dddf440bc6f3bdebfc7a9d,
+      type: 3}
+    PoolSize: 1
+    PoolCanExpand: 0
+    Enabled: 1
+  PoolingMethod: 1
+  CanPoolSameObjectTwice: 1
+--- !u!114 &6420742906584651922
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -60,26 +87,3 @@ MonoBehaviour:
   MinimumZClamp: 0
   MaximumZClamp: 0
   SpawnRotatedToDirection: 1
---- !u!114 &2530469653702255411
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5702729563218886513}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73098ca8f002adc4f9debdbe47a78c9a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  MutualizeWaitingPools: 0
-  NestWaitingPool: 1
-  Pool:
-  - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
-      type: 3}
-    PoolSize: 20
-    PoolCanExpand: 0
-    Enabled: 1
-  PoolingMethod: 1
-  CanPoolSameObjectTwice: 1
-  pooledGameObjects: []

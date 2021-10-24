@@ -91,9 +91,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected float _temporarySpeedFactor;
 		protected float _temporarySpeedFactorRemainingTime;
 		protected float _temporarySavedSpeed;
-		
-		protected AxolControl _axolControl;
-
+			
 		/// <summary>
 		/// Initialization
 		/// </summary>
@@ -111,7 +109,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			_started = DateTime.UtcNow;
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.BeforeGameStart);
 	        GameManager.Instance.SetPointsPerSecond(PointsPerSecond);
-			GameManager.Instance.SetMetersPerSecond(DistanceTraveled);
+
 	        if (GUIManager.Instance != null) 
 	        { 
 				// set the level name in the GUI
@@ -178,10 +176,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public virtual void LevelStart()
 	    {
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
-			//GameManager.Instance.AutoIncrementScore(true);
-			GameManager.Instance.AutoIncrementDistance(true);
+			GameManager.Instance.AutoIncrementScore(true);
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
-			_axolControl.Run();
 	    }
 
 		/// <summary>
@@ -225,8 +221,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 				instance.SetInitialPosition(instance.transform.position);
 				// we feed it to the game manager
 	            CurrentPlayableCharacters.Add(instance);
-				_axolControl = instance.GetComponent(typeof(AxolControl)) as AxolControl;
-
 	        }
 			MMEventManager.TriggerEvent(new MMGameEvent("PlayableCharactersInstantiated"));
 	    }

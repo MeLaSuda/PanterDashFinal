@@ -160,7 +160,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   BoundsBasedOn: 1
   LifeTime: 0
-  OverideSpawnerScale: 0
 --- !u!114 &2818005818749170481
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -186,13 +185,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4a6617bb2a239047a2242ac9b1cc531, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveInY: 0
-  animationCurve:
-    serializedVersion: 2
-    m_Curve: []
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
   Speed: 2
   Acceleration: 0
   Direction: {x: -1, y: 0, z: 0}

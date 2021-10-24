@@ -39,8 +39,6 @@ namespace MoreMountains.Tools
 
 		/// the actual object pool
 		protected List<GameObject> _pooledGameObjects;
-		[HideInInspector]
-		public List<GameObject> pooledGameObjects;
 		protected List<GameObject> _pooledGameObjectsOriginalOrder;
 		protected List<MMMultipleObjectPoolerObject> _randomizedPool;
 		protected string _lastPooledObjectName;
@@ -165,7 +163,6 @@ namespace MoreMountains.Tools
 				newGameObject.transform.SetParent(_waitingPool.transform);	
 			}
 			newGameObject.name=typeOfObject.name;
-			pooledGameObjects.Add(newGameObject);
 			_pooledGameObjects.Add(newGameObject);	
 			return newGameObject;
 		}
@@ -216,6 +213,7 @@ namespace MoreMountains.Tools
 			// if we've reached the end of our list, we start again from the beginning
 			if (_currentIndex>=_pooledGameObjectsOriginalOrder.Count)
 			{
+				MMEventManager.TriggerEvent(new MMGameEvent("SpawnPoolComplete"));
 				ResetCurrentIndex ();
 			}
 

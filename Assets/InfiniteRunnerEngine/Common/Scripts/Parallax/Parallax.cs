@@ -8,7 +8,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	/// Add this class to an object so it'll move in parallax based on the level's speed.
 	/// Note that this method duplicates the object
 	/// </summary>
-	public class Parallax : MMObjectBounds
+	public class Parallax : MMObjectBounds, MMEventListener<MMGameEvent>
 	{
 		public enum PossibleDirections { Left, Right, Up, Down, Forwards, Backwards };
 
@@ -25,8 +25,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected Vector3 _newPosition;
 		protected Vector3 _direction;
 		protected float _width;
-		
-		protected bool _startParallax;
+		protected static bool _scrollLevel;
+
 		/// <summary>
 		/// On start, we store various variables and clone the object
 		/// </summary>
@@ -84,35 +84,59 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// On Update, we move the object and its clone
 		/// </summary>
 	    protected virtual void Update()
-		{	
-			if ((GameManager.Instance.Status == GameManager.GameStatus.GameInProgress))
-				_startParallax=true;
-			
-			if(_startParallax)
-			{
-				// we determine the movement the object and its clone need to apply, based on their speed and the level's speed
-				if (LevelManager.Instance!= null)
-				{ 
-					_movement = _direction * (ParallaxSpeed/10) * LevelManager.Instance.Speed * Time.deltaTime;
-				}
-				else
-				{
-					_movement = _direction * (ParallaxSpeed / 10) * Time.deltaTime;
-				}
-				// we move both objects
-				_clone.transform.Translate(_movement);
-				transform.Translate(_movement);
-			}
+		{		
+			// we determine the movement the object and its clone need to apply, based on their speed and the level's speed
+	        if (LevelManager.Instance!= null)
+	        { 
+				_movement = _direction * (ParallaxSpeed/10) * LevelManager.Instance.Speed * Time.deltaTime;
+	        }
+	        else
+	        {
+				_movement = _direction * (ParallaxSpeed / 10) * Time.deltaTime;
+	        }
+	        // we move both objects
+	        if (_scrollLevel)
+	        {
+		        _clone.transform.Translate(_movement);
+		        transform.Translate(_movement);
+	        }
 
-			
-			// if the object has reached its left limit, we teleport both objects to the right
+
+	        // if the object has reached its left limit, we teleport both objects to the right
 			if (ShouldResetPosition())
 			{
 				transform.Translate(-_direction * _width);
 				_clone.transform.Translate(-_direction * _width);
 			}		
 		}
+		
+		/// <summary>
+		/// Override this to have code executed on the GameStart event
+		/// </summary>
+		public virtual void OnGameStart()
+		{
+			StartScroll();
+		}
+		
+		public virtual void OnMMEvent(MMGameEvent gameEvent)
+		{
+			if(gameEvent.EventName == "GameStart")
+			{ 
+				OnGameStart();
+			}
+		}
+		protected  void StartScroll()
+		{
+			_scrollLevel = true;
+		}
 
+		protected void StopScroll()
+		{
+			_scrollLevel = false;
+		}
+		
+		
+		
 		protected virtual bool ShouldResetPosition()
 		{
 			switch (ParallaxDirection)
@@ -131,6 +155,16 @@ namespace MoreMountains.InfiniteRunnerEngine
 					if (transform.position.x - _width > _initialPosition.x) { return true; } else { return false; }
 			}
 			return false;
+		}
+		
+		protected virtual void OnEnable()
+		{
+			this.MMEventStartListening<MMGameEvent>();
+		}
+
+		protected virtual void OnDisable()
+		{
+			this.MMEventStopListening<MMGameEvent>();
 		}
 	}
 }

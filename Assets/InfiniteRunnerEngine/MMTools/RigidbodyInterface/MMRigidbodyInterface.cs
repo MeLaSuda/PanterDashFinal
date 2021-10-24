@@ -174,22 +174,6 @@ namespace MoreMountains.Tools
 				_rigidbody.AddForce(force);
 			}
 		}
-		
-		/// <summary>
-		/// Adds the specified force to the rigidbody associated to the interface..
-		/// </summary>
-		/// <param name="force">Force.</param>
-		public virtual void AddForceForce(Vector3 force)
-		{
-			if (_mode == "2D") 
-			{
-				_rigidbody2D.AddForce(force,ForceMode2D.Force);
-			}
-			if (_mode == "3D")
-			{
-				_rigidbody.AddForce(force);
-			}
-		}
 
 		/// <summary>
 		/// Adds the specified relative force to the rigidbody associated to the interface..

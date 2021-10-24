@@ -22,8 +22,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public float MinimalDelayBetweenJumps = 0.02f;
 			
 		public int _numberOfJumpsLeft;
-
-		protected bool _running=false;
 		protected bool _jumping=false;
 		protected float _lastJumpTime;
 
@@ -41,11 +39,12 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		protected override void Update ()
 		{
+			_jumping = false;
 
 			// we determine the distance between the ground and the Jumper
 			ComputeDistanceToTheGround();
 			// we send our various states to the animator.      
-			UpdateAllMecanimAnimators ();		
+			UpdateAnimator ();		
 			// if we're supposed to reset the player's position, we lerp its position to its initial position
 			ResetPosition();
 			// we check if the player is out of the death bounds or not
@@ -60,7 +59,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 					_numberOfJumpsLeft = NumberOfJumpsAllowed;
 				}
 			}
-
 		}
 
 		/// <summary>
@@ -68,7 +66,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		protected override void UpdateAllMecanimAnimators()
 		{		
-			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Running", _running);
 			MMAnimator.UpdateAnimatorBoolIfExists(_animator,"Grounded",_grounded);
 			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Jumping", _jumping);
 			MMAnimator.UpdateAnimatorFloatIfExists(_animator, "VerticalSpeed", _rigidbodyInterface.Velocity.y);
@@ -82,10 +79,6 @@ namespace MoreMountains.InfiniteRunnerEngine
  			Jump();
 		}
 
-		public virtual void Run()
-		{
-			_running = true;
-		}
 		public virtual void Jump()
 		{
 			if (!EvaluateJumpConditions())

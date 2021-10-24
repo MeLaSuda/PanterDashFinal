@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 18
-  productGUID: 1198f6f8561494f1fbf08c09e414d9cf
+  productGUID: a328619c15c70bd45930f6b4d6076853
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -287,7 +287,7 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 2800000, guid: 04d0c27c8028249c5885e3957a009068, type: 3}
+      m_Icon: {fileID: 2800000, guid: 8e8dd049a7844d146818f8ce3d218fcf, type: 3}
       m_Width: 128
       m_Height: 128
       m_Kind: 0

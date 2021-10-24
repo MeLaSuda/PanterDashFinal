@@ -157,14 +157,12 @@ namespace MoreMountains.Tools
 			{
 				animator.SetBool(parameterName,value);	
 			}
-
 		}
 
 		public static void UpdateAnimatorTriggerIfExists(Animator animator, string parameterName)
 		{
 			if (animator.HasParameterOfType(parameterName, AnimatorControllerParameterType.Trigger))
 			{
-				
 				animator.SetTrigger(parameterName);
 			}
 		}

@@ -3,7 +3,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System;
 using MoreMountains.Tools;
-// ReSharper disable All
 
 namespace MoreMountains.InfiniteRunnerEngine
 {	
@@ -15,7 +14,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public enum GapOrigins { Spawner, LastSpawnedObject } 
 
 		[Header("Gap between objects")]
-		// ReSharper disable once InvalidXmlDocComment
 		/// is the gap related to the last object or the spawner ?
 		public GapOrigins GapOrigin = GapOrigins.Spawner;
 		/// the minimum gap bewteen two spawned objects
@@ -49,7 +47,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected virtual void Start () 
 		{
 			/// we get the object pooler component
-			_objectPooler = GetComponent<MMObjectPooler> ();
+			_objectPooler = GetComponent<MMObjectPooler> ();	
 		}
 
 	    /// <summary>
@@ -78,14 +76,14 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        // if we haven't spawned anything yet, or if the last spawned transform is inactive, we reset to first spawn.
 	        if ((_lastSpawnedTransform== null) || (!_lastSpawnedTransform.gameObject.activeInHierarchy))
 	        {
-				DistanceSpawn(transform.position + MMMaths.RandomVector3(MinimumGap,MaximumGap));
-				return;
+				DistanceSpawn(transform.position + MMMaths.RandomVector3(MinimumGap,MaximumGap));	
+	            return;
 	        }
 
 	        // if the last spawned object is far ahead enough, we spawn a new object
 			if (transform.InverseTransformPoint(_lastSpawnedTransform.position).x < -_nextSpawnDistance )
 			{
-				Vector3 spawnPosition = transform.position;
+				Vector3 spawnPosition = transform.position;		
 				DistanceSpawn(spawnPosition);	
 			}
 		}

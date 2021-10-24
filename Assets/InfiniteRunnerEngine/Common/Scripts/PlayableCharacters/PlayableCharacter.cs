@@ -23,7 +23,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public float GroundDistanceTolerance = 0.05f;
 		
 		protected Vector3 _initialPosition;
-		public bool _grounded;
+		protected bool _grounded;
 		protected MMRigidbodyInterface _rigidbodyInterface;
 		protected Animator _animator;
 	    protected float _distanceToTheGroundRaycastLength=50f;

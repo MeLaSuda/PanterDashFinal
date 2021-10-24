@@ -17,10 +17,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public int CurrentLives { get; protected set;  }
 		/// the current number of game points
 		public float Points { get; protected set; }
-		
-		/// the current number of meters run
-		public float MetersRun { get; protected set; }
-
 		/// the current time scale
 		public float TimeScale = 1;
 	    /// the various states the game can be in
@@ -36,7 +32,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected float _savedTimeScale;
 	    protected IEnumerator _scoreCoroutine;
 	    protected float _pointsPerSecond;
-		protected float _metersPerSecond;
 	    protected GameStatus _statusBeforePause;
 		protected Coroutine _autoIncrementCoroutine;
 
@@ -60,11 +55,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        _pointsPerSecond = newPointsPerSecond;
 	    }
 		
-		public virtual void SetMetersPerSecond(float newMetersPerSecond)
-	    {
-	        _metersPerSecond = newMetersPerSecond;
-	    }
-
 		/// <summary>
 		/// Sets the status. Status can be accessed by other classes to check if the game is paused, starting, etc
 		/// </summary>
@@ -102,21 +92,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 				StopCoroutine(_autoIncrementCoroutine);
 	        }
 	    }
-		/// <summary>
-		/// Starts or stops the autoincrement of the distance run
-		/// </summary>
-		/// <param name="status">If set to <c>true</c> autoincrements the distance, if set to false, stops the autoincrementation.</param>
-	    public virtual void AutoIncrementDistance(bool status)
-	    {
-	        if (status)
-	        {
-				_autoIncrementCoroutine = StartCoroutine(IncrementDistance());
-	        }
-	        else
-	        {
-				StopCoroutine(_autoIncrementCoroutine);
-	        }
-	    }
+
 		/// <summary>
 		/// Each 0.01 second, increments the score by 1/100th of the number of points it's supposed to increase each second
 		/// </summary>
@@ -129,38 +105,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 	            {
 	                AddPoints(_pointsPerSecond / 100);
 	            }
-	            yield return new WaitForSeconds(0.0f);
+	            yield return new WaitForSeconds(0.01f);
 	        }
 	    }
 		
-		/// <summary>
-		/// Each 0.01 second, increments the score by 1/100th of the number of points it's supposed to increase each second
-		/// </summary>
-		/// <returns>The score.</returns>
-	    protected virtual IEnumerator IncrementDistance()
-		{
-	        while (true)
-	        {
-	            if ((GameManager.Instance.Status == GameStatus.GameInProgress))
-	            {
-	                AddDistance(_metersPerSecond);
-	            }
-	            yield return new WaitForSeconds(0.0f);
-	        }
-	    }
-
-		// <summary>
-		/// Adds the meters run in parameters to the current game meters run.
-		/// </summary>
-		/// <param name="pointsToAdd">Points to add.</param>
-		public virtual void AddDistance(float metersToAdd)
-		{
-			MetersRun += LevelManager.Instance.DistanceTraveled;
-			if (GUIManager.Instance!=null)
-			{
-				GUIManager.Instance.RefreshMetersRun ();
-			}
-		}
 		
 		/// <summary>
 		/// Adds the points in parameters to the current game points.

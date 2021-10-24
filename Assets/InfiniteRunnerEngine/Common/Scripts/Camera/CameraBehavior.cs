@@ -179,12 +179,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected virtual void GetLevelBounds()
 	    {
 	        // camera size calculation (orthographicSize is half the height of what the camera sees.
-	        //float cameraHeight = Camera.main.orthographicSize * 2f;
-			float cameraHeight = _camera.orthographicSize * 2f;
-
-	        //float cameraWidth = cameraHeight * Camera.main.aspect;
-			float cameraWidth = cameraHeight * _camera.aspect;
-
+ 	        float cameraHeight = _camera.orthographicSize * 2f;
+	        float cameraWidth = cameraHeight * _camera.aspect;
 			// we define the coordinates of each corner of the camera's rectangle
 	        _xMin = BottomLeftBounds.x + (cameraWidth / 2);
 	        _xMax = TopRightBounds.x - (cameraWidth / 2);

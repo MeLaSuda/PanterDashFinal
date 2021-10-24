@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections;
 using System;
 using MoreMountains.Tools;
@@ -18,9 +18,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public bool PreserveRatio=false;
 		[Space(10)]	
 		[Header("Rotation")]
-		/// the minimum rotation of a spawned object
+		/// the minimum size of a spawned object
 		public Vector3 MinimumRotation ;
-		/// the maximum rotation of a spawned object
+		/// the maximum size of a spawned object
 		public Vector3 MaximumRotation ;
 		[Space(10)]	
 		[Header("When can it spawn?")]
@@ -48,7 +48,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		public virtual GameObject Spawn(Vector3 spawnPosition,bool triggerObjectActivation=true)
 		{
-
 			// if the spawner can only spawn while the game is in progress, we wait until we're in that state
 	        if (OnlySpawnWhileGameInProgress)
 	        {
@@ -63,17 +62,14 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        	return null;
 	        }
 
-			
 	        /// we get the next object in the pool and make sure it's not null
 	        GameObject nextGameObject = _objectPooler.GetPooledGameObject();
-
 			if (nextGameObject==null)
             {
                 return null;
             }
 
-	        /// we rescale the object but check the override first
-			
+	        /// we rescale the object
 			Vector3 newScale;
 	        if (!PreserveRatio)
 	        {
@@ -81,13 +77,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			}
 			else
 			{
-				
-				if(!nextGameObject.GetComponent<MMPoolableObject>().OverideSpawnerScale)
-					newScale = Vector3.one * UnityEngine.Random.Range (MinimumSize.x, MaximumSize.x);
-				else
-				{
-					newScale = new Vector3(1,1,1);
-				}
+				newScale = Vector3.one * UnityEngine.Random.Range (MinimumSize.x, MaximumSize.x);
 			}
 			nextGameObject.transform.localScale = newScale;		
 			
@@ -119,7 +109,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 				}
 				foreach (Transform child in nextGameObject.transform)
 				{
-					
 					if (child.gameObject.GetComponent<ReactivateOnSpawn>()!=null)
 					{
 						child.gameObject.GetComponent<ReactivateOnSpawn>().Reactivate();

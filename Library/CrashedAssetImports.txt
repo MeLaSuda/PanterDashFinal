@@ -1,1 +1,0 @@
-Assets/Prefabs/SkyMines/SkyMine1x1.prefab
