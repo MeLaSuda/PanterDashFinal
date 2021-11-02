@@ -205,9 +205,12 @@ namespace MoreMountains.InfiniteRunnerEngine
 			return vectorToClamp;
 		}
 
+		
+		/**
 	    /// <summary>
 	    /// Draws on the scene view cubes to show the minimum and maximum gaps, for tweaking purposes.
 	    /// </summary>
+	    ///
 	    protected virtual void OnDrawGizmosSelected()
 	    {
 	        DrawClamps();
@@ -316,6 +319,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 			Gizmos.DrawLine(MMMaths.RotatePointAroundPivot(new Vector3(xMinus5, minimumYClamp, maximumZClamp),transform.position,transform.rotation.eulerAngles),
 				MMMaths.RotatePointAroundPivot(new Vector3(xMinus5, minimumYClamp, minimumZClamp),transform.position,transform.rotation.eulerAngles));
-	    }		
+	    }
+	    */		
 	}
 }

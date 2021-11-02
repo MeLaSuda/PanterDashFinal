@@ -15,7 +15,7 @@ namespace MoreMountains.Tools
 		[InspectorButtonAttribute("ResetCounters")]
 		public bool ResetCountersBtn;
 
-		protected MMMultipleObjectPooler[] _objectPoolersList;
+		public MMMultipleObjectPooler[] _objectPoolersList;
 
 		void Start () 
 		{
@@ -26,7 +26,7 @@ namespace MoreMountains.Tools
 		{
 			foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
 			{
-				pooler.EnableObjects ("Cloud1", false);
+				pooler.EnableObjects ("maize", false);
 			}
 		}
 
@@ -34,7 +34,7 @@ namespace MoreMountains.Tools
 		{
 			foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
 			{
-				pooler.EnableObjects ("Cloud1", true);
+				pooler.EnableObjects ("maize", true);
 			}
 		}
 
