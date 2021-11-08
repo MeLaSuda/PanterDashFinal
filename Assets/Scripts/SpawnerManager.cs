@@ -7,6 +7,13 @@ using MoreMountains.Tools;
 public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
 {
 
+    [InspectorButtonAttribute("DisableMaize")]
+    public bool DisableMaizeBtn;
+    [InspectorButtonAttribute("EnableMaize")]
+    public bool EnablMaizeBtn;
+    [InspectorButtonAttribute("ResetCounters")]
+    public bool ResetCountersBtn;
+    
     // Handles for the spawners that we want to manage
     // Maize
     public Spawner bottomSpawner;
@@ -19,6 +26,31 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
             return;
         _objectPoolersList = FindObjectsOfType (typeof(MMMultipleObjectPooler)) as MMMultipleObjectPooler[];
     }
+    
+    public virtual void DisableMaize()
+    {
+        foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
+        {
+            pooler.EnableObjects ("maize", false);
+        }
+    }
+
+    public virtual void EnableMaize()
+    {
+        foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
+        {
+            pooler.EnableObjects ("maize", true);
+        }
+    }
+
+    public virtual void ResetCounters()
+    {
+        foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
+        {
+            pooler.ResetCurrentIndex ();
+        }
+    }
+
 
     public virtual void OnSpawnPoolComplete()
     {

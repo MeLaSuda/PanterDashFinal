@@ -339,7 +339,7 @@ MonoBehaviour:
   Pool:
   - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
       type: 3}
-    PoolSize: 20
+    PoolSize: 5
     PoolCanExpand: 0
     Enabled: 1
   PoolingMethod: 1
@@ -368,7 +368,7 @@ MonoBehaviour:
   MinimumGap: {x: 1, y: 0, z: 0}
   MaximumGap: {x: 1, y: 0, z: 0}
   MinimumYClamp: 0
-  MaximumYClamp: 10
+  MaximumYClamp: 0
   MinimumZClamp: 0
   MaximumZClamp: 0
   SpawnRotatedToDirection: 1
@@ -536,7 +536,7 @@ MonoBehaviour:
       type: 3}
     PoolSize: 5
     PoolCanExpand: 0
-    Enabled: 1
+    Enabled: 0
   PoolingMethod: 1
   CanPoolSameObjectTwice: 1
 --- !u!1 &843698220
@@ -704,7 +704,7 @@ MonoBehaviour:
       type: 3}
     PoolSize: 5
     PoolCanExpand: 0
-    Enabled: 1
+    Enabled: 0
   PoolingMethod: 1
   CanPoolSameObjectTwice: 1
 --- !u!1001 &1395546144
@@ -902,6 +902,88 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8b1d1328ec81f07408bd9ef50552cd0e, type: 3}
+--- !u!1 &1706496148
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1706496151}
+  - component: {fileID: 1706496150}
+  - component: {fileID: 1706496149}
+  m_Layer: 0
+  m_Name: SpawnerBottomSkyMine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1706496149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706496148}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73098ca8f002adc4f9debdbe47a78c9a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  MutualizeWaitingPools: 0
+  NestWaitingPool: 1
+  Pool:
+  - GameObjectToPool: {fileID: 8607261932667396754, guid: ca9b4d4745aec604e8f7cb5f40615fc7,
+      type: 3}
+    PoolSize: 1
+    PoolCanExpand: 0
+    Enabled: 0
+  PoolingMethod: 1
+  CanPoolSameObjectTwice: 1
+--- !u!114 &1706496150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706496148}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f621f7f1075c49e49d1ad9ad06f2c7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  MinimumSize: {x: 1, y: 1, z: 1}
+  MaximumSize: {x: 1, y: 1, z: 1}
+  PreserveRatio: 0
+  MinimumRotation: {x: 0, y: 0, z: 0}
+  MaximumRotation: {x: 0, y: 0, z: 0}
+  Spawning: 1
+  OnlySpawnWhileGameInProgress: 1
+  InitialDelay: 0
+  GapOrigin: 0
+  MinimumGap: {x: 1, y: 0, z: 0}
+  MaximumGap: {x: 1, y: 0, z: 0}
+  MinimumYClamp: 0
+  MaximumYClamp: 10
+  MinimumZClamp: 0
+  MaximumZClamp: 0
+  SpawnRotatedToDirection: 1
+--- !u!4 &1706496151
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706496148}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 20, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 13
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1939080717
 GameObject:
   m_ObjectHideFlags: 0
@@ -1371,72 +1453,72 @@ PrefabInstance:
     - target: {fileID: 5213588037460591233, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588037673246405, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588037752349829, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588037789027041, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038042936352, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038072898701, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038120753713, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038307766492, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038529214687, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038718007781, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038798414568, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588038951263617, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588039127557019, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5213588039423865832, guid: 69a4b70c03af0426db58c1b96dd2079b,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 69a4b70c03af0426db58c1b96dd2079b, type: 3}
