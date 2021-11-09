@@ -17,6 +17,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public int CurrentLives { get; protected set;  }
 		/// the current number of game points
 		public float Points { get; protected set; }
+		/// the current distance run
+		public float Distance { get; protected set; }
+
 		/// the current time scale
 		public float TimeScale = 1;
 	    /// the various states the game can be in
@@ -32,6 +35,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected float _savedTimeScale;
 	    protected IEnumerator _scoreCoroutine;
 	    protected float _pointsPerSecond;
+	    protected float _distancePerSecond;
 	    protected GameStatus _statusBeforePause;
 		protected Coroutine _autoIncrementCoroutine;
 
@@ -53,6 +57,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public virtual void SetPointsPerSecond(float newPointsPerSecond)
 	    {
 	        _pointsPerSecond = newPointsPerSecond;
+	    }
+	    
+	    public virtual void SetDistancePerSecond(float newPointsPerSecond)
+	    {
+		    _distancePerSecond = newPointsPerSecond;
 	    }
 		
 		/// <summary>
@@ -78,6 +87,41 @@ namespace MoreMountains.InfiniteRunnerEngine
 		}
 
 		/// <summary>
+		/// Starts or stops the autoincrement of the distance
+		/// </summary>
+		/// <param name="status">If set to <c>true</c> autoincrements the distance, if set to false, stops the autoincrementation.</param>
+		public virtual void AutoIncrementDistance(bool status)
+		{
+			if (status)
+			{
+				_autoIncrementCoroutine = StartCoroutine(IncrementDistance());
+			}
+			else
+			{
+				if (_autoIncrementCoroutine == null)
+					return;
+				StopCoroutine(_autoIncrementCoroutine);
+			}
+		}
+
+		/// <summary>
+		/// Each second, increments the distance by 100 meters 
+		/// </summary>
+		/// <returns>The score.</returns>
+		protected virtual IEnumerator IncrementDistance()
+		{
+			while (true)
+			{
+				if ((GameManager.Instance.Status == GameStatus.GameInProgress) && (_distancePerSecond!=0) )
+				{
+					AddDistance(_distancePerSecond / 100);
+				}
+				yield return new WaitForSeconds(0.01f);
+			}
+		}
+
+		
+		/// <summary>
 		/// Starts or stops the autoincrement of the score
 		/// </summary>
 		/// <param name="status">If set to <c>true</c> autoincrements the score, if set to false, stops the autoincrementation.</param>
@@ -89,7 +133,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        }
 	        else
 	        {
-				StopCoroutine(_autoIncrementCoroutine);
+		        if (_autoIncrementCoroutine == null)
+			        return;
+		        StopCoroutine(_autoIncrementCoroutine);
 	        }
 	    }
 
@@ -109,6 +155,19 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        }
 	    }
 		
+		
+		/// <summary>
+		/// Adds the distance in parameters to the current game distance.
+		/// </summary>
+		/// <param name="distanceToAdd">Points to add.</param>
+		public virtual void AddDistance(float distanceToAdd)
+		{
+			Distance += distanceToAdd;
+			if (GUIManager.Instance!=null)
+			{
+				GUIManager.Instance.RefreshDistance ();
+			}
+		}
 		
 		/// <summary>
 		/// Adds the points in parameters to the current game points.

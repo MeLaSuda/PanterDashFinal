@@ -33,6 +33,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public float RunningTime { get; protected set; }
 	    /// the amount of points a player gets per second
 	    public float PointsPerSecond = 20;
+	    /// the amount distance a player moves per second
+	    public float DistancePerSecond = 100;
+
 	    /// the text that will be shown (if not empty) at the start of the level
 		[Multiline]
 	    public String InstructionsText;
@@ -109,6 +112,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			_started = DateTime.UtcNow;
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.BeforeGameStart);
 	        GameManager.Instance.SetPointsPerSecond(PointsPerSecond);
+	        GameManager.Instance.SetDistancePerSecond(DistancePerSecond);
 
 	        if (GUIManager.Instance != null) 
 	        { 
@@ -176,7 +180,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public virtual void LevelStart()
 	    {
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
-			GameManager.Instance.AutoIncrementScore(true);
+			GameManager.Instance.AutoIncrementScore(false);
+			GameManager.Instance.AutoIncrementDistance(true);
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
 	    }
 

@@ -19,7 +19,7 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
     public Spawner bottomSpawner;
     protected MMMultipleObjectPooler[] _objectPoolersList;
 
-    // Start is called before the first frame update
+    protected int _daysPassed = 0;
     void Start()
     {
         if (bottomSpawner == null)
@@ -57,13 +57,23 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         //__bottomSpawner.Spawning = false;
     }
 
+    public virtual void OnDayCompleted()
+    {
+        _daysPassed = _daysPassed + 1;
+        Debug.Log("DAY: " + _daysPassed);
+    }
     public virtual void OnMMEvent(MMGameEvent gameEvent)
     {
         if (gameEvent.EventName == "SpawnPoolComplete")
         {
             OnSpawnPoolComplete();
         }
-
+        else if (gameEvent.EventName == "DayCompleted")
+        {
+            OnDayCompleted();
+        }
+        
+        
     }
             
     protected virtual void OnEnable()

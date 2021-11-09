@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 using System;
+using MoreMountains.Tools;
+
 public class TimeChangeManager : MonoBehaviour
 {
     enum TIME_OF_DAY {DAWN, MORN, MIDDAY, TWILIGHT, EVE};
@@ -21,18 +23,28 @@ public class TimeChangeManager : MonoBehaviour
     public Texture twilightTexture;
     public Texture eveTexture;
 
+    protected int _days = 0;
+    protected int _timeCounter = 0;
     void Start()
     {
         textureObject = this.gameObject;
         _currentTimeOfDay = TIME_OF_DAY.DAWN;
-	    InvokeRepeating("ChangeTime",30,30);
+	    InvokeRepeating("ChangeTime",12,12);
 
     }
-
+    
+    protected void IncrementDayCount()
+    {
+        _days += 1;
+        MMEventManager.TriggerEvent(new MMGameEvent("DayCompleted"));
+        _timeCounter = 0;
+    }
+    
+    
     void ChangeTime()
     {
         ChangeTexture(_currentTimeOfDay);
-	    StartCoroutine(Blend(8.0f));
+	    StartCoroutine(Blend(2.0f));
         if(_currentTimeOfDay == TIME_OF_DAY.DAWN)
             _currentTimeOfDay = TIME_OF_DAY.MORN;
         else if(_currentTimeOfDay == TIME_OF_DAY.MORN)
@@ -45,6 +57,9 @@ public class TimeChangeManager : MonoBehaviour
             _currentTimeOfDay = TIME_OF_DAY.DAWN;
         else{}
 
+        _timeCounter = _timeCounter + 1;
+        if(_timeCounter % 5 == 0)
+            IncrementDayCount();
     }
 
     IEnumerator Blend(float duration)
@@ -128,8 +143,7 @@ public class TimeChangeManager : MonoBehaviour
                 textureObject.GetComponent<SpriteRenderer>().material.SetTexture ("_Texture2", newTexture);
             else
                 textureObject.GetComponent<SpriteRenderer>().sprite =  newSprite;
-
-
+            
         }
 
     }

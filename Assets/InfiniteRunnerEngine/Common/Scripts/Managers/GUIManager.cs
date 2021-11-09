@@ -19,7 +19,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public GameObject HeartsContainer;
 	    /// the points counter
 	    public Text PointsText;
-		/// the level display
+	    /// the distance counter
+	    public Text DistanceText;
+
+	    /// the level display
 		public Text LevelText;
 		/// the countdown at the start of a level
 		public Text CountdownText;
@@ -137,7 +140,18 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if (PointsText==null)
 				return;
 
-			PointsText.text=GameManager.Instance.Points.ToString("000 000 000");	
+			PointsText.text=GameManager.Instance.Points.ToString("MAIZE: 0");	
+		}
+		
+		/// <summary>
+		/// Sets the text to the game manager's points.
+		/// </summary>
+		public virtual void RefreshDistance()
+		{
+			if (DistanceText==null)
+				return;
+
+			DistanceText.text=GameManager.Instance.Distance.ToString("DISTANCE: 000 ");	
 		}
 		
 		/// <summary>
