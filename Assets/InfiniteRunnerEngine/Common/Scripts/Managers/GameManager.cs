@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using MoreMountains.Tools;
@@ -53,8 +54,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 				GUIManager.Instance.Initialize();
 	        }
 	    }
+		
 
-	    public virtual void SetPointsPerSecond(float newPointsPerSecond)
+		public virtual void SetPointsPerSecond(float newPointsPerSecond)
 	    {
 	        _pointsPerSecond = newPointsPerSecond;
 	    }
@@ -180,6 +182,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 			{
 				GUIManager.Instance.RefreshPoints ();
 			}
+			if(Points % 50 == 0){MMEventManager.TriggerEvent(new MMGameEvent("FiftyPointsCollected"));}
+
 		}
 		
 		/// <summary>

@@ -23,28 +23,21 @@ public class TimeChangeManager : MonoBehaviour
     public Texture twilightTexture;
     public Texture eveTexture;
 
-    protected int _days = 0;
-    protected int _timeCounter = 0;
+    private int _timeCounter;
+    private int _daysPassed;
+ 
     void Start()
     {
         textureObject = this.gameObject;
         _currentTimeOfDay = TIME_OF_DAY.DAWN;
-	    InvokeRepeating("ChangeTime",12,12);
+	    InvokeRepeating("ChangeTime",15,12);
 
     }
-    
-    protected void IncrementDayCount()
-    {
-        _days += 1;
-        MMEventManager.TriggerEvent(new MMGameEvent("DayCompleted"));
-        _timeCounter = 0;
-    }
-    
     
     void ChangeTime()
     {
         ChangeTexture(_currentTimeOfDay);
-	    StartCoroutine(Blend(2.0f));
+        StartCoroutine(Blend(2.0f));
         if(_currentTimeOfDay == TIME_OF_DAY.DAWN)
             _currentTimeOfDay = TIME_OF_DAY.MORN;
         else if(_currentTimeOfDay == TIME_OF_DAY.MORN)
@@ -55,11 +48,17 @@ public class TimeChangeManager : MonoBehaviour
             _currentTimeOfDay = TIME_OF_DAY.EVE;
         else if(_currentTimeOfDay == TIME_OF_DAY.EVE)
             _currentTimeOfDay = TIME_OF_DAY.DAWN;
-        else{}
 
-        _timeCounter = _timeCounter + 1;
-        if(_timeCounter % 5 == 0)
-            IncrementDayCount();
+        if (textureObject.name == "sky")
+        {
+            _timeCounter += 1;
+            if (_timeCounter % 5 == 0)
+            {
+                MMEventManager.TriggerEvent(new MMGameEvent("DayCompleted"));
+                _daysPassed += 1;
+            }
+        }
+
     }
 
     IEnumerator Blend(float duration)

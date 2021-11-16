@@ -3,25 +3,41 @@
   <component name="ChangeListManager">
     <list default="true" id="a81a2192-a971-4f11-97aa-e7f5e63bdfde" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.PanterDashFinal/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PanterDashFinal/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GUIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GUIManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Animation/SkyMine/skyMIne.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/SkyMine/skyMIne.anim" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GameManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/LevelManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/LevelManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/mid2.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/mid2.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/PantherDashMainScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/PantherDashMainScene.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/SpawnerManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/SpawnerManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeChangeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TimeChangeManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/CurrentLayout-default.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/Library/CurrentLayout-default.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/Library/CurrentMaximizeLayout.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/EditorUserBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Library/EditorUserBuildSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/ShaderCache/EditorEncounteredVariants" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ShaderCache/EditorEncounteredVariants" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-9d64b3186a0e54646b.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-9d64b3186a0e54646b.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-mainStage.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-mainStage.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/StateCache/SceneView/189f43-mainStage.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/SceneView/189f43-mainStage.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/assetDatabase3" beforeDir="false" afterPath="$PROJECT_DIR$/Library/assetDatabase3" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/expandedItems" beforeDir="false" afterPath="$PROJECT_DIR$/Library/expandedItems" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/29/2970b86054090134599e675dd7e6f2fd" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/29/2970b86054090134599e675dd7e6f2fd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/0f/0f719b9445e49864eb4e1b102bcdc3a0" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/0f/0f719b9445e49864eb4e1b102bcdc3a0" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/0f/0f719b9445e49864eb4e1b102bcdc3a0.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/0f/0f719b9445e49864eb4e1b102bcdc3a0.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/1a/1a4c38f8e3d5dc143bc6e8f25d2a2f84.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/1a/1a4c38f8e3d5dc143bc6e8f25d2a2f84.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/44/44f12193a29a96e48a377ef2710cf82b.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/44/44f12193a29a96e48a377ef2710cf82b.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/4d/4d2a5f5f52e8f6249838855b95a0eddf" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/4d/4d2a5f5f52e8f6249838855b95a0eddf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/6d/6d238dc89f358ca458d36e5484e95057" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/6d/6d238dc89f358ca458d36e5484e95057" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/4d/4de33cef67ce15e4a8cb3d3e6b6b27e2.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/4d/4de33cef67ce15e4a8cb3d3e6b6b27e2.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/53/53d01262beef8f3478829f40c54b17a6.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/53/53d01262beef8f3478829f40c54b17a6.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/5a/5a9af8428ff006c4381602bd6a8deab5.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/5a/5a9af8428ff006c4381602bd6a8deab5.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/5d/5da271984aad9a44a951545d78a516f1.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/5d/5da271984aad9a44a951545d78a516f1.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/6b/6bd6f5ccc880d664c9cf2a614842c306" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/6b/6bd6f5ccc880d664c9cf2a614842c306" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/70/705aa5e60576b334686c06caa9d4bc50.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/70/705aa5e60576b334686c06caa9d4bc50.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/89/895d1e29aa26948718f4c99bd0f71557" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/89/895d1e29aa26948718f4c99bd0f71557" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/89/895d1e29aa26948718f4c99bd0f71557.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/89/895d1e29aa26948718f4c99bd0f71557.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/8b/8b1d1328ec81f07408bd9ef50552cd0e" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/8b/8b1d1328ec81f07408bd9ef50552cd0e" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/98/986df4d84e19a4fec80f0c718990122f" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/98/986df4d84e19a4fec80f0c718990122f" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/b1/b1537507c557d46d3a4963042faeaafe" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/b1/b1537507c557d46d3a4963042faeaafe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/cb/cbdb1e574627e46eb8488c96b265e581" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/cb/cbdb1e574627e46eb8488c96b265e581" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp-Editor.csprojAssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp-Editor.csprojAssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp.csprojAssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp.csprojAssemblyReference.cache" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,10 +54,6 @@
       <filtered-out-file-type name="TAG" />
       <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
     </file-type-list>
-  </component>
-  <component name="HighlightingSettingsPerFile">
-    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Spawner/PDSpawner.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/marco.vidaurre/Documents/Work/PanterDashFinal/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GameManager.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="IdeDocumentHistory">
     <changedPaths>
@@ -110,6 +122,8 @@
       <workItem from="1636290046004" duration="2347000" />
       <workItem from="1636392642439" duration="673000" />
       <workItem from="1636483788729" duration="7033000" />
+      <workItem from="1636883371026" duration="2168000" />
+      <workItem from="1637077903524" duration="6036000" />
     </task>
     <servers />
   </component>

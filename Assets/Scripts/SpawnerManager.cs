@@ -57,6 +57,11 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         //__bottomSpawner.Spawning = false;
     }
 
+    public virtual void FiftyPointsCollected()
+    {
+        Debug.Log("50 points collected");
+        DisableMaize();
+    }
     public virtual void OnDayCompleted()
     {
         _daysPassed = _daysPassed + 1;
@@ -71,6 +76,10 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         else if (gameEvent.EventName == "DayCompleted")
         {
             OnDayCompleted();
+        }
+        else if (gameEvent.EventName == "FiftyPointsCollected")
+        {
+            FiftyPointsCollected();
         }
         
         
