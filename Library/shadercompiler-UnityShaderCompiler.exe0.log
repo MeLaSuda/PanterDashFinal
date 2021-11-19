@@ -1,2 +1,8 @@
 Base path: 'C:/Program Files/Unity/Hub/Editor/2019.2.8f1/Editor/Data', plugins path 'C:/Program Files/Unity/Hub/Editor/2019.2.8f1/Editor/Data/PlaybackEngines'
 Cmd: initializeCompiler
+Cmd: preprocess
+  insize=2545 outsize=1122 ok=1
+Cmd: preprocess
+  insize=1977 outsize=889 ok=1
+Cmd: preprocess
+  insize=1970 outsize=884 ok=1
