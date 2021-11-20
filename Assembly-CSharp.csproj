@@ -102,10 +102,11 @@
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\LinkedSpawnedObject.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\LinkedSpawner.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\OutOfBoundsRecycle.cs" />
-     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\PDSpawner.cs" />
+     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\PantherDashSpawner.cs" />
+     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\PlayerFollowSpawner.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\Spawner.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\TimedSpawner.cs" />
-     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\TimedSpawnerPlayerPos.cs" />
+     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\Utils\TriggerTimeEventUtil.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Demos\BackwardsDragon\Scripts\Dragon.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Demos\Downhill\Scripts\HillRider.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Demos\Downhill\Scripts\StickToHill.cs" />

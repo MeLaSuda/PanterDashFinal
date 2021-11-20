@@ -18,6 +18,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    /// if set to true, the spawner can change the direction of the object. If not the one set in its inspector will be used.
 	    public bool DirectionCanBeChangedBySpawner = true;
 
+	    /// <summary>
+	    ///  Add rotation to object
+	    /// </summary>
+	    ///
+	    public bool AddRotation;
+
+	    
 		public Vector3 Movement { get { return _movement; }}
 	    
 	    protected Vector3 _movement;
@@ -29,9 +36,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    protected virtual void Awake () 
 		{
 	        _initialSpeed = Speed;
-	    }
+		}
+	    
 
-		/// <summary>
+
+	    /// <summary>
 		/// On enable, we reset the object's speed
 		/// </summary>
 	    protected virtual void OnEnable()
@@ -57,6 +66,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 				_movement = Direction * (Speed / 10) * LevelManager.Instance.Speed * Time.deltaTime;
 			}
 			transform.Translate(_movement,Space.World);
+			if(AddRotation)
+				transform.Rotate(Vector3.forward, Space.Self);
 			//MMDebug.DebugLogTime (this.name+"movement : " + _movement);
 			// We apply the acceleration to increase the speed
 			Speed += Acceleration * Time.deltaTime;

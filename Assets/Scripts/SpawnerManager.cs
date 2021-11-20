@@ -6,40 +6,47 @@ using MoreMountains.Tools;
 
 public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
 {
-
-    [InspectorButtonAttribute("DisableMaize")]
-    public bool DisableMaizeBtn;
-    [InspectorButtonAttribute("EnableMaize")]
-    public bool EnablMaizeBtn;
-    [InspectorButtonAttribute("ResetCounters")]
-    public bool ResetCountersBtn;
-    
     // Handles for the spawners that we want to manage
     // Maize
-    public Spawner bottomSpawner;
+    public List<Spawner> maizeSpawners;
     protected MMMultipleObjectPooler[] _objectPoolersList;
-
+    protected List<GameObject> _waitingPoolObjects;
     protected int _daysPassed = 0;
     void Start()
     {
-        if (bottomSpawner == null)
-            return;
         _objectPoolersList = FindObjectsOfType (typeof(MMMultipleObjectPooler)) as MMMultipleObjectPooler[];
+        _waitingPoolObjects = new List<GameObject>();
+        GetWaitingPoolGameObjects();
     }
     
-    public virtual void DisableMaize()
+    protected virtual void GetWaitingPoolGameObjects()
     {
         foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
         {
+            _waitingPoolObjects.Add(pooler.GetWaitingPoolObject());
+        }
+    }
+    
+    public virtual void DisableMaizeSpawner()
+    {
+        foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
+        {
+            pooler.ResetCurrentIndex();
             pooler.EnableObjects ("maize", false);
         }
     }
 
-    public virtual void EnableMaize()
+    public virtual void EnableMaizeSpawner()
     {
-        foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
+        // Randomly select which Pool object to turn on next
+        int r = Random.Range(0, _objectPoolersList.Length);
+        for (int i = 0; i < _objectPoolersList.Length; i++)
         {
-            pooler.EnableObjects ("maize", true);
+            if (i == r)
+            {
+                _objectPoolersList[i].ResetCurrentIndex();
+                _objectPoolersList[i].EnableObjects("maize", true);
+            }
         }
     }
 
@@ -52,15 +59,16 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
     }
 
 
-    public virtual void OnSpawnPoolComplete()
+    public virtual void SpawnerTimeEvent()
     {
-        //__bottomSpawner.Spawning = false;
+        Debug.Log("5 seconds passed");
     }
 
-    public virtual void FiftyPointsCollected()
+    public virtual void AmountOfPointsCollected()
     {
-        Debug.Log("50 points collected");
-        DisableMaize();
+        Debug.Log("Multiple of 20 points collected");
+        DisableMaizeSpawner();
+        StartCoroutine("PauseMaize");
     }
     public virtual void OnDayCompleted()
     {
@@ -69,25 +77,24 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
     }
     public virtual void OnMMEvent(MMGameEvent gameEvent)
     {
-        if (gameEvent.EventName == "SpawnPoolComplete")
-        {
-            OnSpawnPoolComplete();
-        }
-        else if (gameEvent.EventName == "DayCompleted")
+        if (gameEvent.EventName == "DayCompleted")
         {
             OnDayCompleted();
         }
         else if (gameEvent.EventName == "FiftyPointsCollected")
         {
-            FiftyPointsCollected();
+            AmountOfPointsCollected();
         }
-        
-        
+        else if (gameEvent.EventName == "SpawnerTimeEvent")
+        {
+            SpawnerTimeEvent();
+        }
     }
             
     protected virtual void OnEnable()
     {
         this.MMEventStartListening<MMGameEvent>();
+
     }
 
     protected virtual void OnDisable()
@@ -97,13 +104,16 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
 
 
 
-    IEnumerator MoveRandYPos()
+    IEnumerator PauseMaize()
     {
-            yield return new WaitForSeconds(10);
-            var _newMaizePos = Random.Range(0, 9);
-            Debug.Log("Moving stuff to random position on Y (" + _newMaizePos + ")");
-            bottomSpawner.transform.position = new Vector3(bottomSpawner.transform.position.x, _newMaizePos, bottomSpawner.transform.position.z);
-            bottomSpawner.Spawning = !bottomSpawner.Spawning;
-        
+        for (;;)
+        {
+            // Pick a random value to wait before generating maize
+            var randtime = Random.Range(10, 20);
+            yield return new WaitForSeconds(randtime);
+            Debug.Log("Pause Maize production for 10 seconds");
+            EnableMaizeSpawner();
+        }
+
     }
 }

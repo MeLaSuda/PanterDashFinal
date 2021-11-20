@@ -54,7 +54,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8607261932667396754}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 6679808476607056483}
@@ -74,10 +74,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4a6617bb2a239047a2242ac9b1cc531, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Speed: 2
+  Speed: 5
   Acceleration: 0
   Direction: {x: -1, y: 0, z: 0}
   DirectionCanBeChangedBySpawner: 1
+  AddRotation: 1
 --- !u!61 &3440114544976421733
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -91,7 +92,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 1}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -156,7 +157,7 @@ PrefabInstance:
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
@@ -223,7 +224,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5117222627680154353, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
+    - {fileID: 2053577232460697789, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
+    - {fileID: 5578218747038521366, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
 --- !u!1 &8587114261278579842 stripped
 GameObject:
@@ -262,7 +266,7 @@ PrefabInstance:
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
@@ -329,7 +333,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5117222627680154353, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
+    - {fileID: 2053577232460697789, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
+    - {fileID: 5578218747038521366, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
 --- !u!1 &3466123105106397089 stripped
 GameObject:

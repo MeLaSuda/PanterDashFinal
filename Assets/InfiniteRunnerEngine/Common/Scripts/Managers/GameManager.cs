@@ -10,7 +10,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 	/// The game manager is a persistent singleton that handles points and time
 	/// </summary>
 	public class GameManager : Singleton<GameManager>
-	{			
+	{
+		/// Point event number. Throw AmountCollected Event after this many points
+		public int amountCollectedEventNumber;
 		/// the number of lives the player gets (you lose a life when your character (or your characters all) die.
 		/// lose all lives you lose the game and your points.
 		public int TotalLives = 3;
@@ -182,7 +184,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 			{
 				GUIManager.Instance.RefreshPoints ();
 			}
-			if(Points % 50 == 0){MMEventManager.TriggerEvent(new MMGameEvent("FiftyPointsCollected"));}
+			//__ This fires a spawn event 
+			if(Points % amountCollectedEventNumber == 0){MMEventManager.TriggerEvent(new MMGameEvent("AmountOfPointsCollected"));}
 
 		}
 		

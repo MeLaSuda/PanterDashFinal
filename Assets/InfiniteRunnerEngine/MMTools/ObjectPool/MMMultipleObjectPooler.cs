@@ -523,10 +523,16 @@ namespace MoreMountains.Tools
 				}
 			}
 		}
-
+		
+		public virtual GameObject GetWaitingPoolObject()
+		{
+			return _waitingPool;
+		}
+		
 		public virtual void ResetCurrentIndex()
 		{
 			_currentIndex=0;
 		}
+		
 	}
 }
