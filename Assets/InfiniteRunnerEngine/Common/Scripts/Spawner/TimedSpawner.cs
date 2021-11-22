@@ -69,6 +69,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        
 	        Spawn (spawnPosition);
 			
+	        
 			// we schedule the next random spawn time
 			_timeUntilNextSpawn = RandomDuration();
 			_timeSinceLastSpawn = 0f;

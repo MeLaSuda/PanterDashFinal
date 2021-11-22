@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2053577232460697789}
   - component: {fileID: 5117222627680154353}
   - component: {fileID: 5578218747038521366}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: skyMine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -186,7 +186,7 @@ GameObject:
   - component: {fileID: 1180274324050392509}
   - component: {fileID: 6865825984330744320}
   - component: {fileID: 1098564332812296970}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: innerLightsOn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -285,7 +285,7 @@ GameObject:
   m_Component:
   - component: {fileID: 587937944719501524}
   - component: {fileID: 2358103563323545951}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: mineLightsOFF
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -368,7 +368,7 @@ GameObject:
   - component: {fileID: 3327925182546968201}
   - component: {fileID: 1838328149880349756}
   - component: {fileID: 5906222513458217945}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: redLightOn
   m_TagString: Untagged
   m_Icon: {fileID: 0}

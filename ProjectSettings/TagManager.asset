@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 2
   tags:
   - UICamera
+  - Ground
+  - Object
   layers:
   - Default
   - TransparentFX
@@ -19,7 +21,7 @@ TagManager:
   - Editor
   - NoCollisions
   - Wall
-  - 
+  - Points
   - 
   - 
   - 

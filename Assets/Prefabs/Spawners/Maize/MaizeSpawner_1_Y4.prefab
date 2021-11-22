@@ -49,7 +49,7 @@ MonoBehaviour:
   PreserveRatio: 0
   MinimumRotation: {x: 0, y: 0, z: 0}
   MaximumRotation: {x: 0, y: 0, z: 0}
-  Spawning: 1
+  Spawning: 0
   OnlySpawnWhileGameInProgress: 1
   InitialDelay: 0
   GapOrigin: 0
@@ -77,13 +77,8 @@ MonoBehaviour:
   Pool:
   - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
       type: 3}
-    PoolSize: 1
+    PoolSize: 5
     PoolCanExpand: 0
     Enabled: 1
-  - GameObjectToPool: {fileID: 1046469000546130, guid: fede327670dddf440bc6f3bdebfc7a9d,
-      type: 3}
-    PoolSize: 2
-    PoolCanExpand: 0
-    Enabled: 1
-  PoolingMethod: 2
+  PoolingMethod: 1
   CanPoolSameObjectTwice: 1

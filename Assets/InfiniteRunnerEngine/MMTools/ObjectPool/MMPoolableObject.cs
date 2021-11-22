@@ -53,6 +53,16 @@ namespace MoreMountains.Tools
 			CancelInvoke();
 		}
 
+
+		///
+		///  Trigger a 2D Trigger Enter Event
+		///
+		public void TriggerEnter2DEvent()
+		{
+			Debug.Log("called from poolable object");
+			MMEventManager.TriggerEvent(new MMGameEvent("TriggerEnter2DEvent"));
+		}
+
 		/// <summary>
 		/// Triggers the on spawn complete event
 		/// </summary>
@@ -63,5 +73,6 @@ namespace MoreMountains.Tools
 				OnSpawnComplete();
 			}
 		}
+
 	}
 }

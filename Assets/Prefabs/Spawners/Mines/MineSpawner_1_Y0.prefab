@@ -48,14 +48,14 @@ MonoBehaviour:
   MaximumSize: {x: 1, y: 1, z: 1}
   PreserveRatio: 0
   MinimumRotation: {x: 0, y: 0, z: 0}
-  MaximumRotation: {x: 0, y: 0, z: 360}
+  MaximumRotation: {x: 0, y: 0, z: 0}
   Spawning: 1
   OnlySpawnWhileGameInProgress: 1
   InitialDelay: 0
   MinSpawnTime: 1
-  MaxSpawnTime: 1
-  MinPosition: {x: 0, y: 2, z: 0}
-  MaxPosition: {x: 0, y: 6, z: 0}
+  MaxSpawnTime: 10
+  MinPosition: {x: 0, y: 7.5, z: 0}
+  MaxPosition: {x: 0, y: 7.5, z: 0}
 --- !u!114 &7554578858044495886
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71,9 +71,9 @@ MonoBehaviour:
   MutualizeWaitingPools: 0
   NestWaitingPool: 1
   Pool:
-  - GameObjectToPool: {fileID: 8607261932667396754, guid: ca9b4d4745aec604e8f7cb5f40615fc7,
+  - GameObjectToPool: {fileID: 1659680129810936044, guid: 76a19daff0878914dbab70f30dde84c5,
       type: 3}
-    PoolSize: 20
+    PoolSize: 1
     PoolCanExpand: 0
     Enabled: 1
   PoolingMethod: 0

@@ -1,12 +1,14 @@
 ﻿using UnityEngine;
 using System.Collections;
 using System;
+using System.Collections.Generic;
 using MoreMountains.Tools;
+using UnityEditor;
 
 namespace MoreMountains.InfiniteRunnerEngine
 {	
 	[RequireComponent (typeof (MMObjectPooler))]
-	public class Spawner : MonoBehaviour 
+	public class Spawner : MonoBehaviour , MMEventListener<MMGameEvent>
 	{
 
 		[Header("Size")]
@@ -33,6 +35,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 	    protected MMObjectPooler _objectPooler;
 	    protected float _startTime;
+
+	    protected bool _wasTriggered;
 
 		/// <summary>
 		/// On awake, we get the objectPooler component
@@ -91,17 +95,40 @@ namespace MoreMountains.InfiniteRunnerEngine
 			// we position the object
 			nextGameObject.transform.position =spawnPosition;
 			
+			
 			// we set the object's rotation
 			nextGameObject.transform.eulerAngles = new Vector3 (
 				UnityEngine.Random.Range (MinimumRotation.x, MaximumRotation.x), 
 				UnityEngine.Random.Range (MinimumRotation.y, MaximumRotation.y), 
 				UnityEngine.Random.Range (MinimumRotation.z, MaximumRotation.z)
 				);
+			
 
+			
 			// we activate the object
 	        nextGameObject.gameObject.SetActive(true);
+	        
+	        // Check for over lap
+	        Collider2D[] allOverlappingColliders = new Collider2D[16];
+	        ContactFilter2D contact_filter_2D = new ContactFilter2D();
+	        contact_filter_2D.useTriggers = true;
+	        contact_filter_2D.SetLayerMask(LayerMask.GetMask("Mine", "Points"));
+	        contact_filter_2D.useLayerMask = true;
+			
+	        int result = Physics2D.OverlapCollider(nextGameObject.GetComponent<BoxCollider2D>(), contact_filter_2D, allOverlappingColliders);
+	        if (result > 0 && allOverlappingColliders.Length > 0 )
+	        {
+		        foreach (var c in allOverlappingColliders)
+		        {
+			        if (c != null && c.gameObject.layer != nextGameObject.layer)
+			        {
+				        nextGameObject.gameObject.SetActive(false);
+				        return null;
+			        }
+		        }
+	        }
 
-			if (triggerObjectActivation)
+	        if (triggerObjectActivation)
 			{
 				if (nextGameObject.GetComponent<MMPoolableObject>()!=null)
 				{
@@ -120,6 +147,18 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    }
 
 
-		
+		public virtual void OnMMEvent(MMGameEvent gameEvent)
+		{
+
+		}
+		protected virtual void OnEnable()
+		{
+			this.MMEventStartListening<MMGameEvent>();
+		}
+
+		protected virtual void OnDisable()
+		{
+			this.MMEventStopListening<MMGameEvent>();
+		}
 	}
 }

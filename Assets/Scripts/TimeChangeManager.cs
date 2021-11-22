@@ -49,12 +49,13 @@ public class TimeChangeManager : MonoBehaviour
         else if(_currentTimeOfDay == TIME_OF_DAY.EVE)
             _currentTimeOfDay = TIME_OF_DAY.DAWN;
 
+        //_Pick one object "the sky" and work out if a day has passed. 
         if (textureObject.name == "sky")
         {
             _timeCounter += 1;
             if (_timeCounter % 5 == 0)
             {
-                MMEventManager.TriggerEvent(new MMGameEvent("DayCompleted"));
+                MMEventManager.TriggerEvent(new MMGameEvent("OnDayCompletedEvent"));
                 _daysPassed += 1;
             }
         }

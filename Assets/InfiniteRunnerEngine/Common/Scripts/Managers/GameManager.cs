@@ -185,7 +185,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 				GUIManager.Instance.RefreshPoints ();
 			}
 			//__ This fires a spawn event 
-			if(Points % amountCollectedEventNumber == 0){MMEventManager.TriggerEvent(new MMGameEvent("AmountOfPointsCollected"));}
+			if(Points % amountCollectedEventNumber == 0){MMEventManager.TriggerEvent(new MMGameEvent("AmountOfPointsCollectedEvent"));}
 
 		}
 		

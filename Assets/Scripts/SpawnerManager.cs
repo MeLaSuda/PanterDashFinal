@@ -9,6 +9,7 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
     // Handles for the spawners that we want to manage
     // Maize
     public List<Spawner> maizeSpawners;
+    public List<Spawner> mineSpawners;
     protected MMMultipleObjectPooler[] _objectPoolersList;
     protected List<GameObject> _waitingPoolObjects;
     protected int _daysPassed = 0;
@@ -18,7 +19,11 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         _waitingPoolObjects = new List<GameObject>();
         GetWaitingPoolGameObjects();
     }
-    
+
+    void Update()
+    {
+        
+    }
     protected virtual void GetWaitingPoolGameObjects()
     {
         foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
@@ -27,25 +32,23 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         }
     }
     
-    public virtual void DisableMaizeSpawner()
+    public virtual void DisableMaizeSpawners()
     {
-        foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
+        foreach (Spawner s in maizeSpawners)
         {
-            pooler.ResetCurrentIndex();
-            pooler.EnableObjects ("maize", false);
+            s.Spawning = false;
         }
     }
 
     public virtual void EnableMaizeSpawner()
     {
-        // Randomly select which Pool object to turn on next
-        int r = Random.Range(0, _objectPoolersList.Length);
-        for (int i = 0; i < _objectPoolersList.Length; i++)
+        // Randomly select which Spawner object to turn on next
+        int r = Random.Range(0, maizeSpawners.Count);
+        for (int i = 0; i < maizeSpawners.Count; i++)
         {
             if (i == r)
             {
-                _objectPoolersList[i].ResetCurrentIndex();
-                _objectPoolersList[i].EnableObjects("maize", true);
+                maizeSpawners[i].Spawning = true;
             }
         }
     }
@@ -58,32 +61,41 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         }
     }
 
-
+/// <summary>
+/// These are all of the Events that the Spawn Manager can use 
+/// </summary>
+    // Time Event
     public virtual void SpawnerTimeEvent()
     {
-        Debug.Log("5 seconds passed");
+        //Debug.Log("Spawner Time Event Fired.");
+        EnableMaizeSpawner();
     }
-
-    public virtual void AmountOfPointsCollected()
+    // Amount of points collected event
+    public virtual void AmountOfPointsCollectedEvent()
     {
-        Debug.Log("Multiple of 20 points collected");
-        DisableMaizeSpawner();
-        StartCoroutine("PauseMaize");
+        //Debug.Log("Amount of Points Collected Event Fired.");
     }
-    public virtual void OnDayCompleted()
+    
+    // A day has passed event
+    public virtual void OnDayCompletedEvent()
     {
+        //Debug.Log("On Day Completed Event Fired.");
         _daysPassed = _daysPassed + 1;
-        Debug.Log("DAY: " + _daysPassed);
     }
+    
+    /// <summary>
+    ///  The Event Listener
+    /// </summary>
+    /// <param name="gameEvent"></param>
     public virtual void OnMMEvent(MMGameEvent gameEvent)
     {
-        if (gameEvent.EventName == "DayCompleted")
+        if (gameEvent.EventName == "OnDayCompletedEvent")
         {
-            OnDayCompleted();
+            OnDayCompletedEvent();
         }
-        else if (gameEvent.EventName == "FiftyPointsCollected")
+        else if (gameEvent.EventName == "AmountOfPointsCollectedEvent")
         {
-            AmountOfPointsCollected();
+            AmountOfPointsCollectedEvent();
         }
         else if (gameEvent.EventName == "SpawnerTimeEvent")
         {

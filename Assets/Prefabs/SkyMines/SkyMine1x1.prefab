@@ -39,7 +39,7 @@ GameObject:
   - component: {fileID: 3440114544976421733}
   - component: {fileID: 1477993547879678075}
   - component: {fileID: 1723540135198989528}
-  m_Layer: 0
+  m_Layer: 14
   m_Name: SkyMine1x1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -103,7 +103,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1, y: 2}
+  m_Size: {x: 1, y: 3}
   m_EdgeRadius: 0
 --- !u!114 &1477993547879678075
 MonoBehaviour:
@@ -148,6 +148,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4724205232008877994, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
@@ -224,10 +229,26 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7163927398522766940, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 7131024309215378743, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 9211508065479846480, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5117222627680154353, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
     - {fileID: 2053577232460697789, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
     - {fileID: 5578218747038521366, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
+    - {fileID: 8491291731054233296, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
 --- !u!1 &8587114261278579842 stripped
 GameObject:
@@ -257,6 +278,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4724205232008877994, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 7644652729030377803, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
         type: 3}
@@ -333,10 +359,26 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7163927398522766940, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 7131024309215378743, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 9211508065479846480, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_Layer
+      value: 14
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5117222627680154353, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
     - {fileID: 2053577232460697789, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
     - {fileID: 5578218747038521366, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
+    - {fileID: 8491291731054233296, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
 --- !u!1 &3466123105106397089 stripped
 GameObject:
