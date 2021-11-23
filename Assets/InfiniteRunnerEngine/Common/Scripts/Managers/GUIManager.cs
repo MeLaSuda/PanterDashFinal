@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
@@ -28,7 +29,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public Text CountdownText;
 		/// the screen used for all fades
 		public Image Fader;
-						
+		/// what day it is
+		public Text DayCount;
 		/// <summary>
 		/// Initialization
 		/// </summary>
@@ -144,7 +146,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		}
 		
 		/// <summary>
-		/// Sets the text to the game manager's points.
+		/// Sets the text to the game manager's distance.
 		/// </summary>
 		public virtual void RefreshDistance()
 		{
@@ -163,6 +165,17 @@ namespace MoreMountains.InfiniteRunnerEngine
 				return;
 
 			LevelText.text=name;		
+		}
+		
+		/// <summary>
+		/// Sets the day count in the HUD
+		/// </summary>
+		public virtual void SetDayCount(int day)
+		{
+			if (DayCount==null)
+				return;
+
+			DayCount.text= String.Format("DAY {0:#,###.##}", day);		
 		}
 		
 		/// <summary>

@@ -9,8 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7229574767120092550}
-  - component: {fileID: 7229574767120092549}
-  - component: {fileID: 7229574767120092548}
+  - component: {fileID: 6661610745585450118}
+  - component: {fileID: 3876355856751992091}
   m_Layer: 0
   m_Name: MaizeSpawner_1_Y4
   m_TagString: Untagged
@@ -32,7 +32,7 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7229574767120092549
+--- !u!114 &6661610745585450118
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -41,7 +41,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7229574767120092547}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2f621f7f1075c49e49d1ad9ad06f2c7c, type: 3}
+  m_Script: {fileID: 11500000, guid: 9825c1a75a1139e4698dc2d0aa2eed3a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   MinimumSize: {x: 1, y: 1, z: 1}
@@ -49,18 +49,14 @@ MonoBehaviour:
   PreserveRatio: 0
   MinimumRotation: {x: 0, y: 0, z: 0}
   MaximumRotation: {x: 0, y: 0, z: 0}
-  Spawning: 0
+  Spawning: 1
   OnlySpawnWhileGameInProgress: 1
   InitialDelay: 0
-  GapOrigin: 0
-  MinimumGap: {x: 1, y: 0, z: 0}
-  MaximumGap: {x: 1, y: 0, z: 0}
-  MinimumYClamp: 0
-  MaximumYClamp: 0
-  MinimumZClamp: 0
-  MaximumZClamp: 0
-  SpawnRotatedToDirection: 1
---- !u!114 &7229574767120092548
+  MinSpawnTime: 1
+  MaxSpawnTime: 1
+  MinPosition: {x: 0, y: 0, z: 0}
+  MaxPosition: {x: 0, y: 0, z: 0}
+--- !u!114 &3876355856751992091
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -75,10 +71,10 @@ MonoBehaviour:
   MutualizeWaitingPools: 0
   NestWaitingPool: 1
   Pool:
-  - GameObjectToPool: {fileID: 1862452665616712, guid: 9d64b3186a0e54646b23a0a8d17058fb,
+  - GameObjectToPool: {fileID: 4279737377972723761, guid: ace7a918b351ad043b9beeebcc9d57ae,
       type: 3}
-    PoolSize: 5
+    PoolSize: 1
     PoolCanExpand: 0
     Enabled: 1
-  PoolingMethod: 1
+  PoolingMethod: 0
   CanPoolSameObjectTwice: 1

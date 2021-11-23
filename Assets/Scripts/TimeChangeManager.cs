@@ -1,8 +1,7 @@
 ﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using System;
 using MoreMountains.Tools;
+using MoreMountains.InfiniteRunnerEngine;
 
 public class TimeChangeManager : MonoBehaviour
 {
@@ -57,6 +56,7 @@ public class TimeChangeManager : MonoBehaviour
             {
                 MMEventManager.TriggerEvent(new MMGameEvent("OnDayCompletedEvent"));
                 _daysPassed += 1;
+                GUIManager.Instance.SetDayCount(_daysPassed);
             }
         }
 

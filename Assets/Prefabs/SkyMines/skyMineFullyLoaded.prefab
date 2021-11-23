@@ -60,13 +60,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4a6617bb2a239047a2242ac9b1cc531, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveInY: 0
-  amplitude: 0.5
-  frequency: 1
   Speed: 2
   Acceleration: 0
   Direction: {x: -1, y: 0, z: 0}
   DirectionCanBeChangedBySpawner: 1
+  AddRotation: 0
+--- !u!111 &3966750992601037531
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1727501877291120247}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 7400000, guid: de381adb8f3c54186881e03289250239, type: 2}
+  m_Animations:
+  - {fileID: 7400000, guid: de381adb8f3c54186881e03289250239, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
 --- !u!1001 &7506524255053650983
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -134,11 +148,23 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 7163927398522766940, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 5906222513458217945, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 6ee9bb37fa2c3473f93051fd546fff3d, type: 3}
 --- !u!1 &3000302975810653069 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4724205232008877994, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
+    type: 3}
+  m_PrefabInstance: {fileID: 7506524255053650983}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1727501877291120247 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9211508065479846480, guid: 6ee9bb37fa2c3473f93051fd546fff3d,
     type: 3}
   m_PrefabInstance: {fileID: 7506524255053650983}
   m_PrefabAsset: {fileID: 0}

@@ -215,6 +215,7 @@
      <Compile Include="Assets\Scripts\SpawnerManager.cs" />
      <Compile Include="Assets\Scripts\TimeChangeManager.cs" />
      <Compile Include="Assets\Scripts\Timer.cs" />
+     <Compile Include="Assets\Scripts\WarningIcon.cs" />
      <None Include="Assets\InfiniteRunnerEngine\MMInterface\Common\Shaders\GreyScale.shader" />
      <None Include="Assets\LightningBolt\Readme.txt" />
      <None Include="Assets\InfiniteRunnerEngine\Demos\SkyTheory\Models\Materials\MoreMountainsCelShading.shader" />
