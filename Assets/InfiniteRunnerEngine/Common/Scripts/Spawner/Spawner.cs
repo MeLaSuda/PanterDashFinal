@@ -11,6 +11,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 	public class Spawner : MonoBehaviour , MMEventListener<MMGameEvent>
 	{
 
+		[Header("Warning System")] 
+		public GameObject WarningGameObject;
+		// Where to place the icon
+		[SerializeField]
+		protected Vector2 WarningIconPosition;
 		[Header("Size")]
 		/// the minimum size of a spawned object
 		public Vector3 MinimumSize=new Vector3(1,1,1) ;
@@ -128,6 +133,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 		        }
 	        }
 
+	        if (WarningGameObject != null)
+	        {
+		        WarningIconPosition = new Vector2(8.0f,nextGameObject.transform.position.y);
+		        StartCoroutine("ShowWarningIcon");
+	        }
+	        
+
 	        if (triggerObjectActivation)
 			{
 				if (nextGameObject.GetComponent<MMPoolableObject>()!=null)
@@ -147,6 +159,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    }
 
 
+		IEnumerator ShowWarningIcon()
+		{
+			GameObject warnGO = Instantiate(WarningGameObject, WarningIconPosition, Quaternion.identity);
+			yield return new WaitForSeconds(2);
+			Destroy(warnGO);
+		}
+		
 		public virtual void OnMMEvent(MMGameEvent gameEvent)
 		{
 
