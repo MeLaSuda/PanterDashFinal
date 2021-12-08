@@ -15,7 +15,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	public class TouchZone : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 	{
 		/// the list of possible bindable actions
-	    public enum TouchZoneActions { MainAction,Pause,Left,Right,Up,Down }
+	    public enum TouchZoneActions { MainAction,Pause,Left,Right,Up,Down,Start }
 		/// the binding of a possible action
 	    public TouchZoneActions TouchZoneBinding;
 		/// should the component send an event when the zone is pressed down ?
@@ -72,6 +72,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 	                OnPointerUpAction = "DownButtonUp";
 	                OnPointerPressedAction = "DownButtonPressed";
 	                break;
+	            case TouchZoneActions.Start:
+		            OnPointerDownAction = "StartButtonDown";
+		            OnPointerUpAction = "StartButtonUp";
+		            OnPointerPressedAction = "StartButtonPressed";
+		            break;
 	        }
 
 	        if (!SendDownEvent) { OnPointerDownAction = null; }

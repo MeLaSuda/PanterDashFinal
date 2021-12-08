@@ -135,7 +135,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 	        if (WarningGameObject != null)
 	        {
-		        WarningIconPosition = new Vector2(8.0f,nextGameObject.transform.position.y);
+		        WarningIconPosition = new Vector2(WarningIconPosition.x,nextGameObject.transform.position.y);
 		        StartCoroutine("ShowWarningIcon");
 	        }
 	        
@@ -162,7 +162,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		IEnumerator ShowWarningIcon()
 		{
 			GameObject warnGO = Instantiate(WarningGameObject, WarningIconPosition, Quaternion.identity);
-			yield return new WaitForSeconds(2);
+			yield return new WaitForSeconds(1);
 			Destroy(warnGO);
 		}
 		

@@ -22,7 +22,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public float Points { get; protected set; }
 		/// the current distance run
 		public float Distance { get; protected set; }
-
 		/// the current time scale
 		public float TimeScale = 1;
 	    /// the various states the game can be in
@@ -51,12 +50,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        CurrentLives = TotalLives;
 	        _savedTimeScale = TimeScale;
 	        Time.timeScale = TimeScale;
-	        if (GUIManager.Instance!=null)
-	        {
-				GUIManager.Instance.Initialize();
-	        }
-	    }
-		
+		}
 
 		public virtual void SetPointsPerSecond(float newPointsPerSecond)
 	    {

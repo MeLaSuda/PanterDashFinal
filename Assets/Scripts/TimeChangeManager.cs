@@ -25,12 +25,12 @@ public class TimeChangeManager : MonoBehaviour
     private int _timeCounter;
     private int _daysPassed;
  
+    
     void Start()
     {
         textureObject = this.gameObject;
         _currentTimeOfDay = TIME_OF_DAY.DAWN;
 	    InvokeRepeating("ChangeTime",15,12);
-
     }
     
     void ChangeTime()

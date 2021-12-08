@@ -27,6 +27,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if (Input.GetButtonUp("Pause")) { PauseButtonUp(); }
 			if (Input.GetButton("Pause")) { PauseButtonPressed(); }
 
+			if (Input.GetButtonDown("Start")) { StartButtonDown(); }
+			if (Input.GetButtonUp("Start")) { StartButtonUp(); }
+			if (Input.GetButton("Start")) { StartButtonPressed(); }
+
+			
 			if (Input.GetButtonDown("MainAction")) { MainActionButtonDown(); }
 			if (Input.GetButtonUp("MainAction")) { MainActionButtonUp(); }
 			if (Input.GetButton("MainAction")) { MainActionButtonPressed(); }
@@ -63,6 +68,19 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		public virtual void PauseButtonPressed() {}
 
+		/// PAUSE BUTTON ----------------------------------------------------------------------------------------------------------------
+		/// <summary>
+		/// Triggered once when the pause button is pressed down
+		/// </summary>
+		public virtual void StartButtonDown() { LevelManager.Instance.PrepareIntroStart(); }
+		/// <summary>
+		/// Triggered once when the pause button is released
+		/// </summary>
+		public virtual void StartButtonUp() {}
+		/// <summary>
+		/// Triggered while the pause button is being pressed
+		/// </summary>
+		public virtual void StartButtonPressed() {}
 
 		/// MAIN ACTION BUTTON ----------------------------------------------------------------------------------------------------------------
 		/// <summary>
@@ -73,7 +91,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        if ( (LevelManager.Instance.ControlScheme==LevelManager.Controls.SingleButton)
 				|| (LevelManager.Instance.ControlScheme==LevelManager.Controls.Swipe) )
 	        {
-	            if (GameManager.Instance.Status == GameManager.GameStatus.GameOver)
+		        if (GameManager.Instance.Status == GameManager.GameStatus.GameOver)
 	            {
 	                LevelManager.Instance.GameOverAction();
 	                return;

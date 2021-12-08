@@ -29,7 +29,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// <param name="levelName">Level name.</param>
 	    public virtual void GoToLevel()
 	    {
-			LoadingSceneManager.LoadScene(NextLevelName);
+		    Debug.Log("PRESSED");
+			//LoadingSceneManager.LoadScene(NextLevelName);
 	    }    
 	}
 }

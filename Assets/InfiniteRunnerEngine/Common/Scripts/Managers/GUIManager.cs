@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
+using System.Text;
 using MoreMountains.Tools;
 
 namespace MoreMountains.InfiniteRunnerEngine
@@ -31,18 +32,16 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public Image Fader;
 		/// what day it is
 		public Text DayCount;
+
+		/// start intro button
+		public GameObject startIntroButton;
+		
 		/// <summary>
 		/// Initialization
 		/// </summary>
 		public virtual void Initialize()
 		{
-			RefreshPoints();
-	        InitializeLives();
-
-			if (CountdownText != null && CountdownText.text == null)
-	        {
-				CountdownText.enabled=false;
-			}
+			//Debug.Log("GUIManager Initialize");
 	    }
 
 		/// <summary>
@@ -51,6 +50,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public virtual void InitializeLives()
 	    {
 
+		    Debug.Log("Initialize Lives");
 	    	if (HeartsContainer==null)
 	    		return;
 
@@ -83,11 +83,23 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        }
 	    }
 
-	    /// <summary>
+		///
+		/// <summary>
+		/// Prepare and GUI elements for the cinematic intro
+		/// </summary>
+		public virtual void OnIntroStart()
+		{
+			startIntroButton.SetActive(false);
+		}
+		
+
+		/// <summary>
 	    /// Override this to have code executed on the GameStart event
 	    /// </summary>
 	    public virtual void OnGameStart()
 	    {
+		    RefreshPoints();
+		    InitializeLives();
 	    }
 		
 		/// <summary>
@@ -222,6 +234,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 					break;
 				case "GameStart":
 					OnGameStart();
+					break;
+				case "GameIntroStart":
+					OnIntroStart();
 					break;
 			}
 		}

@@ -2,9 +2,8 @@
 <Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
-    <_TargetFrameworkDirectories>non_empty_path_generated_by_unity.rider.package</_TargetFrameworkDirectories>
-    <_FullFrameworkReferenceAssemblyPaths>non_empty_path_generated_by_unity.rider.package</_FullFrameworkReferenceAssemblyPaths>
-    <DisableHandlePackageFileConflicts>true</DisableHandlePackageFileConflicts>
+    <CscToolPath>C:\Program Files\Unity\Hub\Editor\2019.2.8f1\Editor\Data\Tools\RoslynScripts</CscToolPath>
+    <CscToolExe>unity_csc.bat</CscToolExe>
   </PropertyGroup>
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -56,6 +55,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+     <Compile Include="Assets\Animation\Intro\TeleporterBeam.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Achievements\AchievementRules.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Camera\CameraBehavior.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Decoration\BackgroundMusic.cs" />
@@ -69,6 +69,7 @@
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\Map.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\MapButton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\SplashScreen.cs" />
+     <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\StartIntroScreen.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\StartScreen.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\SwipeZone.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\TouchZone.cs" />
@@ -219,6 +220,7 @@
      <None Include="Assets\InfiniteRunnerEngine\MMInterface\Common\Shaders\GreyScale.shader" />
      <None Include="Assets\LightningBolt\Readme.txt" />
      <None Include="Assets\InfiniteRunnerEngine\Demos\SkyTheory\Models\Materials\MoreMountainsCelShading.shader" />
+     <None Include="Assets\Shaders\BlendVertexColorWithUV.shader" />
      <None Include="Assets\InfiniteRunnerEngine\README.txt" />
      <None Include="Assets\Shaders\CustomBlend2Textures.shader" />
      <None Include="Assets\InfiniteRunnerEngine\MMInterface\Common\Shaders\VerticalGradient.shader" />

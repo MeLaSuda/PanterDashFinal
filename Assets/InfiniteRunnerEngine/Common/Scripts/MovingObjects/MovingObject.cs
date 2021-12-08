@@ -67,7 +67,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			}
 			transform.Translate(_movement,Space.World);
 			if(AddRotation)
-				transform.Rotate(Vector3.forward, Space.Self);
+				transform.Rotate(Vector3.forward , Space.Self);
 			//MMDebug.DebugLogTime (this.name+"movement : " + _movement);
 			// We apply the acceleration to increase the speed
 			Speed += Acceleration * Time.deltaTime;

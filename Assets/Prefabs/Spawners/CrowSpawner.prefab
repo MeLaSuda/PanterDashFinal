@@ -68,7 +68,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   WarningGameObject: {fileID: 4777756181633397832, guid: 5fa92bfc1f6b7a248b7e199c03a154ef,
     type: 3}
-  WarningIconPosition: {x: 0, y: 5}
+  WarningIconPosition: {x: 8, y: 0}
   MinimumSize: {x: 1, y: 1, z: 1}
   MaximumSize: {x: 1, y: 1, z: 1}
   PreserveRatio: 0

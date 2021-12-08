@@ -114,34 +114,43 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        GameManager.Instance.SetPointsPerSecond(PointsPerSecond);
 	        GameManager.Instance.SetDistancePerSecond(DistancePerSecond);
 
+			// We don't use this unless we are debugging a specific scene or we think of a use for it. 
 	        if (GUIManager.Instance != null) 
 	        { 
-				// set the level name in the GUI
-				GUIManager.Instance.SetLevelName(SceneManager.GetActiveScene().name);		
+				// set the level name in the GUI 
+				GUIManager.Instance.SetLevelName(null);		
 				// fade in
 				GUIManager.Instance.FaderOn(false,IntroFadeDuration);
 			}
-
-	        PrepareStart();
+	        
 		}
+		
+		/// <summary>
+		/// Handles everything before intro cinematic.
+		/// </summary>
+		public virtual void PrepareIntroStart()
+		{
+			MMEventManager.TriggerEvent(new MMGameEvent("GameIntroStart"));
+			PlayIntroCinematic();
+		}
+
 		
 		/// <summary>
 		/// Handles everything before the actual start of the game.
 		/// </summary>
 		protected virtual void PrepareStart()
-		{		
-			//if we're supposed to show a countdown we schedule it, otherwise we just start the level
-			if (StartCountdown>0)
-			{
-				GameManager.Instance.SetStatus(GameManager.GameStatus.BeforeGameStart);
-	            StartCoroutine(PrepareStartCountdown());	
-			}	
-			else
-			{
-	            LevelStart();
-	        }	
+		{ 
+			LevelStart();
 		}
 		
+		///
+		/// Play Game Cinematic
+		///
+		protected virtual void PlayIntroCinematic()
+		{
+			Debug.Log("Preparing Intro Start");
+			
+		}
 		/// <summary>
 		/// Handles the initial start countdown display
 		/// </summary>
