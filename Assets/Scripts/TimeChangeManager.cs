@@ -9,7 +9,8 @@ public class TimeChangeManager : MonoBehaviour
 
     TIME_OF_DAY _currentTimeOfDay;
     GameObject textureObject;
-
+    private SpriteRenderer _spriteRenderer;
+    
     public Sprite dawnSprite; 
     public Sprite mornSprite;
     public Sprite midSprite;
@@ -30,8 +31,16 @@ public class TimeChangeManager : MonoBehaviour
     {
         textureObject = this.gameObject;
         _currentTimeOfDay = TIME_OF_DAY.DAWN;
-	    InvokeRepeating("ChangeTime",15,12);
+        _spriteRenderer = GetComponent<SpriteRenderer>();
     }
+
+    public void StartChangeTime()
+    {
+        if (!_spriteRenderer.enabled)
+            _spriteRenderer.enabled = true;
+        InvokeRepeating("ChangeTime",15,12);
+    }
+    
     
     void ChangeTime()
     {

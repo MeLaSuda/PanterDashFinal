@@ -58,6 +58,16 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public float MaximumSpeed = 50f;
 		/// the acceleration (per second) at which the level will go from InitialSpeed to MaximumSpeed
 		public float SpeedAcceleration=1f;
+
+		[Space(10)] 
+		[Header("TimeManager")] 
+		public TimeChangeManager[] TimeChangeManagerManager;
+		
+		
+		[Space(10)] 
+		[Header("Intro")] 
+		public IntroManager IntroManager;
+		
 		
 		[Space(10)]
 		[Header("Intro and Outro durations")]
@@ -149,6 +159,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected virtual void PlayIntroCinematic()
 		{
 			Debug.Log("Preparing Intro Start");
+			IntroManager.PlayIntro();
 			
 		}
 		/// <summary>
@@ -191,6 +202,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
 			GameManager.Instance.AutoIncrementScore(false);
 			GameManager.Instance.AutoIncrementDistance(true);
+			foreach (var tcm in TimeChangeManagerManager)
+			{
+				tcm.StartChangeTime();
+			}
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
 	    }
 
