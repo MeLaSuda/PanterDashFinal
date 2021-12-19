@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 using System.Collections;
+using System.Linq;
 using MoreMountains.Tools;
 
 namespace MoreMountains.InfiniteRunnerEngine
@@ -35,6 +36,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 		protected float _startPressTime;
 
+		protected SpriteRenderer _spriteRenderer;
 		/// <summary>
 		/// On Start() we initialize the last jump time
 		/// </summary>
@@ -42,8 +44,24 @@ namespace MoreMountains.InfiniteRunnerEngine
 		{
 			_lastJumpTime=Time.time;
 			_numberOfJumpsLeft = NumberOfJumpsAllowed;
+			_spriteRenderer = GetComponent<SpriteRenderer>();
 		}
 
+		
+		///<summary>
+		/// This method handles the players intro aniamtion
+		/// </summary>
+
+		public  void  PlayIntroAnim()
+		{
+			_animator.SetBool("PlayIntro", true);
+		}
+
+		public void EndPlayIntroAnim()
+		{
+			_animator.SetBool("PlayIntro", false);
+		}
+		
 		/// <summary>
 		/// Updates all mecanim animators.
 		/// </summary>

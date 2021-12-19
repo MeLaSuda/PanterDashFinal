@@ -48,7 +48,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		{
 			
 		}
-		
+
+
 		/// <summary>
 		/// This method initializes all essential elements
 		/// </summary>
