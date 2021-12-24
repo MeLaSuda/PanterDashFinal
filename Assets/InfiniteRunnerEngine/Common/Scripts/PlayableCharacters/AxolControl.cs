@@ -47,19 +47,35 @@ namespace MoreMountains.InfiniteRunnerEngine
 			_spriteRenderer = GetComponent<SpriteRenderer>();
 		}
 
+
+		IEnumerator MoveToStartPosition()
+		{
+			float elapsedTime = 0.0f;
+			float waitTime = 2.5f;
+			Vector3 currentPos = transform.position;
+			while (elapsedTime < waitTime)
+			{
+				transform.position = Vector3.Lerp(currentPos, LevelManager.Instance.StartingPosition.transform.position, ( elapsedTime / waitTime));
+				elapsedTime += Time.deltaTime;
+				yield return null;
+			}
+			
+		}
+		
 		
 		///<summary>
 		/// This method handles the players intro aniamtion
 		/// </summary>
-
 		public  void  PlayIntroAnim()
 		{
-			_animator.SetBool("PlayIntro", true);
+			Run();
+			StartCoroutine("MoveToStartPosition");
 		}
 
 		public void EndPlayIntroAnim()
 		{
-			_animator.SetBool("PlayIntro", false);
+			_running = false;
+			ShouldResetPosition = true;
 		}
 		
 		/// <summary>
@@ -113,8 +129,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 			_grounded = false;
 			_flying=true;
 			ApplyFlyForce();
-
-
 			
 		}
 		
@@ -132,6 +146,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			// we check if the player is out of the death bounds or not
 	        CheckDeathConditions ();
 
+	        
 			// we reset our jump variables if needed
 			if (_grounded && (GameManager.Instance.Status == GameManager.GameStatus.GameInProgress))
 			{
@@ -147,6 +162,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if(!_grounded && !_flying){_jumping=true;}
 
 			
+			// Adjusting drag based on velocity
 			if(_rigidbodyInterface.Velocity.y < -5.0f)
 				_rigidbodyInterface.InternalRigidBody2D.drag=1.0f;
 			else

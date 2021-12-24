@@ -34,6 +34,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public Text DayCount;
 
 		/// start intro button
+		public GameObject startIntroSprite;
+
 		public GameObject startIntroButton;
 		
 		/// <summary>
@@ -89,9 +91,20 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		public virtual void OnIntroStart()
 		{
+			startIntroSprite.SetActive(false);
 			startIntroButton.SetActive(false);
+
 		}
 		
+		
+		///
+		/// <summary>
+		/// Prepare and GUI elements for the end of the cinematic intro
+		/// </summary>
+		public virtual void OnIntroEnd()
+		{
+		}
+
 
 		/// <summary>
 	    /// Override this to have code executed on the GameStart event
@@ -237,6 +250,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 					break;
 				case "GameIntroStart":
 					OnIntroStart();
+					break;
+				case "GameIntroEnd":
+					OnIntroEnd();
 					break;
 			}
 		}

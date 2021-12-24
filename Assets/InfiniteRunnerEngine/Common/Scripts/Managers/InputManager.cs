@@ -70,15 +70,15 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 		/// PAUSE BUTTON ----------------------------------------------------------------------------------------------------------------
 		/// <summary>
-		/// Triggered once when the pause button is pressed down
+		/// Triggered once when the start button is pressed down
 		/// </summary>
 		public virtual void StartButtonDown() { LevelManager.Instance.PrepareIntroStart(); }
 		/// <summary>
-		/// Triggered once when the pause button is released
+		/// Triggered once when the start button is released
 		/// </summary>
 		public virtual void StartButtonUp() {}
 		/// <summary>
-		/// Triggered while the pause button is being pressed
+		/// Triggered while the start button is being pressed
 		/// </summary>
 		public virtual void StartButtonPressed() {}
 

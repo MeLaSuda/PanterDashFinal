@@ -5,38 +5,49 @@
       <change beforePath="$PROJECT_DIR$/.idea/.idea.PanterDashFinal/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PanterDashFinal/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Intro/CinematicIntroTimeline.playable" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Intro/CinematicIntroTimeline.playable" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Animation/Player/PlayerAnimController.controller" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Player/PlayerAnimController.controller" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animation/Player/idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animation/Player/idle.anim" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GUIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GUIManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/InputManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/InputManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/LevelManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/LevelManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/PlayableCharacters/AxolControl.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/PlayableCharacters/AxolControl.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/PlayableCharacters/PlayableCharacter.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/PlayableCharacters/PlayableCharacter.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/MMTools/RigidbodyInterface/MMRigidbodyInterface.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InfiniteRunnerEngine/MMTools/RigidbodyInterface/MMRigidbodyInterface.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/back.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/back.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Materials/front.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/front.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Materials/mid0.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/mid0.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Materials/mid1.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/mid1.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Materials/mid2.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/mid2.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/sky.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/sky.mat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Prefabs/AxolPrefab.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/AxolPrefab.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/PantherDashMainScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/PantherDashMainScene.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/IntroManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/IntroManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeChangeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TimeChangeManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/CurrentLayout-default.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/Library/CurrentLayout-default.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/Library/CurrentMaximizeLayout.dwlt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/InspectorExpandedItems.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Library/InspectorExpandedItems.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/SceneVisibilityState.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Library/SceneVisibilityState.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Library/ScriptAssemblies/Assembly-CSharp.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-7f3e38cec0c6a438bb.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-7f3e38cec0c6a438bb.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-5f99ba17e09034db8a.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/Hierarchy/de7197-5f99ba17e09034db8a.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/StateCache/SceneView/189f43-7f3e38cec0c6a438bb.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/SceneView/189f43-7f3e38cec0c6a438bb.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/StateCache/SceneView/189f43-mainStage.json" beforeDir="false" afterPath="$PROJECT_DIR$/Library/StateCache/SceneView/189f43-mainStage.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/Timeline/2ae66fb75f12bf44196d0c627e743e6f.pref" beforeDir="false" afterPath="$PROJECT_DIR$/Library/Timeline/2ae66fb75f12bf44196d0c627e743e6f.pref" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/assetDatabase3" beforeDir="false" afterPath="$PROJECT_DIR$/Library/assetDatabase3" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/expandedItems" beforeDir="false" afterPath="$PROJECT_DIR$/Library/expandedItems" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/0d/0de7f012a9218f84eae40bdc53f12137" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/0d/0de7f012a9218f84eae40bdc53f12137" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/1e/1eac7cbe197dc794dbaed99e0565d2de" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/1e/1eac7cbe197dc794dbaed99e0565d2de" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/27/27644f641aa0e4c6ebfaeb9805e2ce98.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/27/27644f641aa0e4c6ebfaeb9805e2ce98.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/29/2970b86054090134599e675dd7e6f2fd" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/29/2970b86054090134599e675dd7e6f2fd" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/2a/2ae66fb75f12bf44196d0c627e743e6f.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/2a/2ae66fb75f12bf44196d0c627e743e6f.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/49/49a87c50061e44915b607836e2637689.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/49/49a87c50061e44915b607836e2637689.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/73/73070a739eb744d119a7ba29a9a319aa.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/73/73070a739eb744d119a7ba29a9a319aa.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/5f/5f99ba17e09034db8adf246ecc572d28.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/5f/5f99ba17e09034db8adf246ecc572d28.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/6d/6d238dc89f358ca458d36e5484e95057" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/6d/6d238dc89f358ca458d36e5484e95057" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/77/776eac5c2c91f1b41affc8d9a49e3b80" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/77/776eac5c2c91f1b41affc8d9a49e3b80" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/7f/7f3e38cec0c6a438bb84a2a0f8515e56" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/7f/7f3e38cec0c6a438bb84a2a0f8515e56" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/7f/7f3e38cec0c6a438bb84a2a0f8515e56.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/7f/7f3e38cec0c6a438bb84a2a0f8515e56.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Library/metadata/9b/9b048ce0ad76741ecabaafaefe37e41f" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/9b/9b048ce0ad76741ecabaafaefe37e41f" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/be/beab7d294103a4d499e8c1c7db58585a.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/be/beab7d294103a4d499e8c1c7db58585a.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Library/metadata/f1/f15ab8fd34b2b4d2c872fa581a2e2a79.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/f1/f15ab8fd34b2b4d2c872fa581a2e2a79.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp.csprojAssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/Assembly-CSharp.csprojAssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/cb/cbdb1e574627e46eb8488c96b265e581" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/cb/cbdb1e574627e46eb8488c96b265e581" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/e0/e0cb78396d312cf478bc5265a2a78222" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/e0/e0cb78396d312cf478bc5265a2a78222" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Library/metadata/f7/f766cc51058df4a6c8eb68ffa0d7fe2f.info" beforeDir="false" afterPath="$PROJECT_DIR$/Library/metadata/f7/f766cc51058df4a6c8eb68ffa0d7fe2f.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,13 +68,21 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Spawner/PantherDashSpawner.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Animation/Intro/TeleporterBeam.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/WarningIcon.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/GUI/StartIntroScreen.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.cinemachine@2.7.1/Runtime/Behaviours/CinemachineCameraOffset.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Shaders/CustomBlend2Textures.shader" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/PlayableCharacters/AxolControl.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Spawner/Utils/TriggerTimeEventUtil.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GameManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/InputManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/IntroManager.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.test-framework@1.0.13/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../../../../Program Files/Unity/Hub/Editor/2019.2.8f1/Editor/Data/Resources/PackageManager/BuiltInPackages/com.unity.ugui/Runtime/EventSystem/EventSystem.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/WarningIcon.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/LevelManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/GUI/StartIntroScreen.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/Managers/GUIManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.cinemachine@2.7.1/Runtime/Behaviours/CinemachineCameraOffset.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/TimeChangeManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.test-framework@1.0.13/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/InfiniteRunnerEngine/Common/Scripts/PlayableCharacters/PlayableCharacter.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="IdeDocumentHistory">
     <changedPaths>
@@ -155,6 +174,8 @@
       <workItem from="1639424204859" duration="862000" />
       <workItem from="1639596407513" duration="5457000" />
       <workItem from="1639904991081" duration="9998000" />
+      <workItem from="1640019525887" duration="6385000" />
+      <workItem from="1640337596698" duration="20835000" />
     </task>
     <servers />
   </component>

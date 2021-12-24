@@ -77,7 +77,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected virtual void Update ()
 	    {
 	        // we send our various states to the animator.      
-	        UpdateAnimator ();
+	        //UpdateAnimator ();
 
 	        // if we're supposed to reset the player's position, we lerp its position to its initial position
 	        ResetPosition();
@@ -86,7 +86,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			CheckDeathConditions ();
 
 			// we determine the distance between the ground and the Jumper
-			ComputeDistanceToTheGround();
+			//ComputeDistanceToTheGround();
 		}
 
 

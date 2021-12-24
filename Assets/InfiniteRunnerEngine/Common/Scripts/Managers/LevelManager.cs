@@ -42,6 +42,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 
 	    [Space(10)]
+	    [Header("Time Change Manager")]
+	    public TimeChangeManager[] timeChangeManager = new TimeChangeManager[12];
+
+	    [Space(10)]
 		[Header("Level Bounds")]
 		/// the line after which objects can be recycled
 		public Bounds RecycleBounds;
@@ -59,10 +63,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// the acceleration (per second) at which the level will go from InitialSpeed to MaximumSpeed
 		public float SpeedAcceleration=1f;
 
-		[Space(10)] 
-		[Header("TimeManager")] 
-		public TimeChangeManager[] TimeChangeManagerManager;
-		
 		
 		[Space(10)] 
 		[Header("Intro")] 
@@ -110,6 +110,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		protected virtual void Start()
 		{
+			timeChangeManager = GameObject.FindObjectsOfType<TimeChangeManager>();
+
 	        Speed = InitialSpeed;
 	        DistanceTraveled = 0;
 
@@ -148,7 +150,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// <summary>
 		/// Handles everything before the actual start of the game.
 		/// </summary>
-		protected virtual void PrepareStart()
+		public virtual void PrepareStart()
 		{ 
 			LevelStart();
 		}
@@ -199,13 +201,15 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 	    public virtual void LevelStart()
 	    {
+		    //__ Begin Time Change
+		    foreach (TimeChangeManager tcm in timeChangeManager)
+		    {
+			    tcm.StartChangeTime();
+		    }
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
 			GameManager.Instance.AutoIncrementScore(false);
 			GameManager.Instance.AutoIncrementDistance(true);
-			foreach (var tcm in TimeChangeManagerManager)
-			{
-				tcm.StartChangeTime();
-			}
+
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
 	    }
 
@@ -243,11 +247,13 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        for (int i = 0; i < PlayableCharacters.Count; i++)
 	        {
 	        	// we instantiate the corresponding prefab
-	            PlayableCharacter instance = (PlayableCharacter)Instantiate(PlayableCharacters[i]);            
+	            PlayableCharacter instance = (PlayableCharacter)Instantiate(PlayableCharacters[i], StartingPosition.transform.position - new Vector3(5.0f, 0.0f, 0.0f), Quaternion.identity);    
+
 	            // we position it based on the StartingPosition point
-				instance.transform.position = new Vector3(StartingPosition.transform.position.x + i * DistanceBetweenCharacters, StartingPosition.transform.position.y, StartingPosition.transform.position.z);
+				//instance.transform.position = new Vector3(StartingPosition.transform.position.x + i * DistanceBetweenCharacters, StartingPosition.transform.position.y, StartingPosition.transform.position.z);
 				// we set manually its initial position
-				instance.SetInitialPosition(instance.transform.position);
+				instance.SetInitialPosition(StartingPosition.transform.position);
+				//instance.SetInitialPosition(new Vector3(StartingPosition.transform.position.x, StartingPosition.transform.position.y, StartingPosition.transform.position.z));
 				// we feed it to the game manager
 	            CurrentPlayableCharacters.Add(instance);
 	        }

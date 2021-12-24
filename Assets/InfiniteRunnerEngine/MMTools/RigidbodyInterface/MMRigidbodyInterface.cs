@@ -36,7 +36,8 @@ namespace MoreMountains.Tools
 		/// <value>The internal rigid body2 d.</value>
 		public Rigidbody2D InternalRigidBody2D 
 		{
-			get {
+			get 
+			{
 				return _rigidbody2D;
 			}
 		}

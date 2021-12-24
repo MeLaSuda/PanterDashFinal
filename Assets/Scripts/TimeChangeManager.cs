@@ -1,11 +1,12 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using UnityEngine;
 using MoreMountains.Tools;
 using MoreMountains.InfiniteRunnerEngine;
 
 public class TimeChangeManager : MonoBehaviour
 {
-    enum TIME_OF_DAY {DAWN, MORN, MIDDAY, TWILIGHT, EVE};
+    public enum TIME_OF_DAY {DAWN, MORN, MIDDAY, TWILIGHT, EVE};
 
     TIME_OF_DAY _currentTimeOfDay;
     GameObject textureObject;
@@ -25,7 +26,7 @@ public class TimeChangeManager : MonoBehaviour
 
     private int _timeCounter;
     private int _daysPassed;
- 
+    private bool gameStarted;
     
     void Start()
     {
@@ -36,40 +37,40 @@ public class TimeChangeManager : MonoBehaviour
 
     public void StartChangeTime()
     {
-        if (!_spriteRenderer.enabled)
-            _spriteRenderer.enabled = true;
+        textureObject.GetComponent<SpriteRenderer>().material.SetTexture ("_Texture2", dawnTexture);
+        StartCoroutine(Blend(1.0f));
         InvokeRepeating("ChangeTime",15,12);
     }
     
-    
     void ChangeTime()
     {
-        ChangeTexture(_currentTimeOfDay);
-        StartCoroutine(Blend(2.0f));
-        if(_currentTimeOfDay == TIME_OF_DAY.DAWN)
-            _currentTimeOfDay = TIME_OF_DAY.MORN;
-        else if(_currentTimeOfDay == TIME_OF_DAY.MORN)
-            _currentTimeOfDay = TIME_OF_DAY.MIDDAY;
-        else if(_currentTimeOfDay == TIME_OF_DAY.MIDDAY)
-            _currentTimeOfDay = TIME_OF_DAY.TWILIGHT;
-        else if(_currentTimeOfDay == TIME_OF_DAY.TWILIGHT)
-            _currentTimeOfDay = TIME_OF_DAY.EVE;
-        else if(_currentTimeOfDay == TIME_OF_DAY.EVE)
-            _currentTimeOfDay = TIME_OF_DAY.DAWN;
+            ChangeTexture(_currentTimeOfDay);
+            StartCoroutine(Blend(2.0f));
+            if (_currentTimeOfDay == TIME_OF_DAY.DAWN)
+                _currentTimeOfDay = TIME_OF_DAY.MORN;
+            else if (_currentTimeOfDay == TIME_OF_DAY.MORN)
+                _currentTimeOfDay = TIME_OF_DAY.MIDDAY;
+            else if (_currentTimeOfDay == TIME_OF_DAY.MIDDAY)
+                _currentTimeOfDay = TIME_OF_DAY.TWILIGHT;
+            else if (_currentTimeOfDay == TIME_OF_DAY.TWILIGHT)
+                _currentTimeOfDay = TIME_OF_DAY.EVE;
+            else if (_currentTimeOfDay == TIME_OF_DAY.EVE)
+                _currentTimeOfDay = TIME_OF_DAY.DAWN;
 
-        //_Pick one object "the sky" and work out if a day has passed. 
-        if (textureObject.name == "sky")
-        {
-            _timeCounter += 1;
-            if (_timeCounter % 5 == 0)
+            //_Pick one object "the sky" and work out if a day has passed. 
+            if (textureObject.name == "sky")
             {
-                MMEventManager.TriggerEvent(new MMGameEvent("OnDayCompletedEvent"));
-                _daysPassed += 1;
-                GUIManager.Instance.SetDayCount(_daysPassed);
+                _timeCounter += 1;
+                if (_timeCounter % 5 == 0)
+                {
+                    MMEventManager.TriggerEvent(new MMGameEvent("OnDayCompletedEvent"));
+                    _daysPassed += 1;
+                    GUIManager.Instance.SetDayCount(_daysPassed);
+                }
             }
-        }
-
+            
     }
+    
 
     IEnumerator Blend(float duration)
     {
@@ -91,7 +92,7 @@ public class TimeChangeManager : MonoBehaviour
         
     }
 
-    void ChangeTexture(TIME_OF_DAY tod) 
+    public void ChangeTexture(TIME_OF_DAY tod) 
     {
 
         if(tod == TIME_OF_DAY.DAWN)
