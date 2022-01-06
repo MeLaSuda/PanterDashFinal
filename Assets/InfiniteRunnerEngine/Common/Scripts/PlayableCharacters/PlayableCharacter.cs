@@ -265,7 +265,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 	    public virtual void Die()
 		{
-			Destroy(gameObject);
+			Debug.Log("Disabled in PlayableChracter");
+			//Destroy(gameObject);
 		}
 
 		/// <summary>

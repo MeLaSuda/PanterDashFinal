@@ -70,12 +70,12 @@ namespace MoreMountains.InfiniteRunnerEngine
 	            string resourceURL = "";
 	            if (deadLives>0)
 	            {
-	                resourceURL = "GUI/GUIHeartEmpty";
+	                resourceURL = "GUI/GUILifeEmpty";
 	            }
 	            else
 	            {
 	            	// if the life is still 'alive', we display a full heart
-	                resourceURL = "GUI/GUIHeartFull";
+	                resourceURL = "GUI/GUILifeFull";
 	            }
 	            // we instantiate the heart gameobject and position it
 	            GameObject heart = (GameObject)Instantiate(Resources.Load(resourceURL));

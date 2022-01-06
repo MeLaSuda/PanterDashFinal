@@ -52,12 +52,14 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 			if (_timeSinceLastSpawn > _timeUntilNextSpawn)
 			{
-				TimeSpawn ();
+				TimeSpawn();
 			}
 
-			_playerTransform = LevelManager.Instance.CurrentPlayableCharacters[0].gameObject.transform;
-
-			_timeSinceLastSpawn += Time.deltaTime;
+			if (GameManager.Instance.Status == GameManager.GameStatus.GameInProgress)
+			{
+				_playerTransform = LevelManager.Instance.CurrentPlayableCharacters[0].gameObject.transform;
+				_timeSinceLastSpawn += Time.deltaTime;
+			}
 		}
 
 		/// <summary>

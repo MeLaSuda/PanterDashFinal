@@ -52,7 +52,6 @@ public class IntroManager : MonoBehaviour
 
     public void EndIntro()
     {
-        Debug.Log("End of Intro..");
         MMEventManager.TriggerEvent(new MMGameEvent("GameIntroEnd"));
         LevelManager.Instance.PrepareStart();
     }

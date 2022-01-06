@@ -160,9 +160,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		///
 		protected virtual void PlayIntroCinematic()
 		{
-			Debug.Log("Preparing Intro Start");
 			IntroManager.PlayIntro();
-			
 		}
 		/// <summary>
 		/// Handles the initial start countdown display
@@ -461,7 +459,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 	    public virtual void LifeLostAction()
 	    {   
-	        ResetLevel();
+		    Debug.LogFormat("Life Action Lost , Hold till Reset Level");
+	        //__ResetLevel();
 	    }
 		
 		/// <summary>
@@ -478,16 +477,18 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// <returns>The player co.</returns>
 		protected virtual IEnumerator KillCharacterCo(PlayableCharacter player)
 		{
-			LevelManager.Instance.CurrentPlayableCharacters.Remove(player);
+			GameManager.Instance.SetStatus(GameManager.GameStatus.LifeLost);
 			player.Die();
 			//yield return new WaitForSeconds(0.5f);
 			yield return new WaitForSeconds(0f);
 	        	        
+			//CurrentPlayableCharacters.Remove(player);
+
 			// if this was the last character, we trigger the all characters are dead coroutine
-			if (LevelManager.Instance.CurrentPlayableCharacters.Count==0)
-			{
-				AllCharactersAreDead();
-			}
+			//if (CurrentPlayableCharacters.Count==0)
+			//{
+			//	AllCharactersAreDead();
+			//}
 					
 		}
 		

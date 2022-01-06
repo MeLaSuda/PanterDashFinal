@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 708513058346838699}
   - component: {fileID: 4462431813024307166}
   - component: {fileID: 3272526488808447429}
+  - component: {fileID: 1318833766883005585}
   m_Layer: 0
   m_Name: RobotBird
   m_TagString: Untagged
@@ -196,3 +197,15 @@ MonoBehaviour:
   FollowX: 1
   FollowY: 1
   FollowZ: 0
+--- !u!114 &1318833766883005585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4777756181633397832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0bce0a8dd118a14bb804c28e9b44bd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
