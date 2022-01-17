@@ -463,6 +463,27 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        //__ResetLevel();
 	    }
 		
+		
+		/// <summary>
+		/// GoIntoGhostMode.
+		/// </summary>
+		public virtual void GoIntoGhostMode(PlayableCharacter player)
+		{
+			StartCoroutine(GoIntoGhostModeCo(player));
+		}
+
+		/// <summary>
+		/// Coroutine that kills the player, stops the camera, resets the points.
+		/// </summary>
+		/// <returns>The player co.</returns>
+		protected virtual IEnumerator GoIntoGhostModeCo(PlayableCharacter player)
+		{
+			GameManager.Instance.SetStatus(GameManager.GameStatus.GhostMode);
+			player.GoIntoGhostMode();
+			yield return new WaitForSeconds(0f);
+		}
+
+
 		/// <summary>
 		/// Kills the player.
 		/// </summary>
@@ -477,7 +498,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// <returns>The player co.</returns>
 		protected virtual IEnumerator KillCharacterCo(PlayableCharacter player)
 		{
-			GameManager.Instance.SetStatus(GameManager.GameStatus.LifeLost);
+			GameManager.Instance.SetStatus(GameManager.GameStatus.GhostMode);
 			player.Die();
 			//yield return new WaitForSeconds(0.5f);
 			yield return new WaitForSeconds(0f);
@@ -489,7 +510,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 			//{
 			//	AllCharactersAreDead();
 			//}
-					
 		}
 		
 		/// <summary>

@@ -40,8 +40,15 @@ namespace MoreMountains.InfiniteRunnerEngine
 			PlayableCharacter player = collidingObject.GetComponent<PlayableCharacter>();
 			if (player==null) { return; }	
 
-			// we ask the LevelManager to kill the character
-			LevelManager.Instance.KillCharacter(player);
+			// let's check what mode we are in. If we are not in Ghost mode then go into ghost mode
+			if (GameManager.Instance.Status == GameManager.GameStatus.GhostMode)
+			{
+				LevelManager.Instance.KillCharacter(player);
+			}
+			else
+			{
+				LevelManager.Instance.GoIntoGhostMode(player);
+			}
 		}
 	}
 }

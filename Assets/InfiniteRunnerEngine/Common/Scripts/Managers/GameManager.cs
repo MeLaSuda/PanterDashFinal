@@ -25,7 +25,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// the current time scale
 		public float TimeScale = 1;
 	    /// the various states the game can be in
-	    public enum GameStatus { BeforeGameStart, GameInProgress, Paused, GameOver, LifeLost, GoalReached };
+	    public enum GameStatus { BeforeGameStart, GameInProgress, Paused, GameOver, GhostMode, LifeLost, GoalReached };
 	    /// the current status of the game
 	    public GameStatus Status{ get; protected set; }
 

@@ -27,6 +27,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		public int _numberOfJumpsLeft;
 		public float flyAfterTime;
 
+
+		protected bool _ghosted = false;
 		protected bool _running=false;
 		protected bool _jumping=false;
 
@@ -87,6 +89,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			MMAnimator.UpdateAnimatorBoolIfExists(_animator,"Grounded",_grounded);
 			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Jumping", _jumping);
 			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Flying", _flying);
+			MMAnimator.UpdateAnimatorBoolIfExists(_animator, "Ghosted", _ghosted);
 			MMAnimator.UpdateAnimatorFloatIfExists(_animator, "VerticalSpeed", _rigidbodyInterface.Velocity.y);
 		}
 		
@@ -105,7 +108,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 		public override void MainActionOngoing()
 		{
-			if (GameManager.Instance.Status != GameManager.GameStatus.GameInProgress && 
+			if (GameManager.Instance.Status != GameManager.GameStatus.GameInProgress &&
+			    GameManager.Instance.Status != GameManager.GameStatus.GhostMode && 
 			    GameManager.Instance.CurrentLives == 0)
 			{
 				return;
@@ -128,9 +132,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 			// Use this if you DO NOT want to seperate jumping from flying
 			//___________________________________________________________
 			_grounded = false;
+			_running = false;
 			_flying=true;
 			ApplyFlyForce();
-			
+
 		}
 		
 		/// <summary>
@@ -149,7 +154,9 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 	        
 			// we reset our jump variables if needed
-			if (_grounded && (GameManager.Instance.Status == GameManager.GameStatus.GameInProgress) && GameManager.Instance.CurrentLives > 0 )
+			if (_grounded && 
+			    (GameManager.Instance.Status == GameManager.GameStatus.GameInProgress || GameManager.Instance.Status == GameManager.GameStatus.GhostMode) && 
+			    GameManager.Instance.CurrentLives > 0 )
 			{
 				_running = true;
 				_jumping = false;
@@ -303,7 +310,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 			Debug.Log("KILL THE PLAYER");
 		}
 
-
+		public override void GoIntoGhostMode()
+		{
+			Debug.Log("Go Into Ghost Mode");
+			_ghosted = true;
+		}
 		/*
 		/// <summary>
 		/// What happens when the main action button button is released

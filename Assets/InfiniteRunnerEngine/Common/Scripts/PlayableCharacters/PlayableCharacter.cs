@@ -252,6 +252,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        }
 	    }
 
+		
+		public virtual void GoIntoGhostMode()
+		{ 
+		}
+
 		/// <summary>
 		/// Disables the playable character
 		/// </summary>
@@ -265,9 +270,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 	    public virtual void Die()
 		{
-			Debug.Log("Disabled in PlayableChracter");
+			Debug.Log("Disabled in PlayableCharacter");
 			//Destroy(gameObject);
 		}
+		
+		
 
 		/// <summary>
 		/// Disables the collisions.
