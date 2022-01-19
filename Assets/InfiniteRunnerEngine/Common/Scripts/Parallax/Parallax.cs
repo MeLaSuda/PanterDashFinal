@@ -26,6 +26,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected Vector3 _direction;
 		protected float _width;
 		protected static bool _scrollLevel;
+		protected Transform _parent;
 
 		/// <summary>
 		/// On start, we store various variables and clone the object
@@ -71,10 +72,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 			}
 
 
-			_initialPosition=transform.position	;	
-		
+			_initialPosition=transform.position	;
+			_parent = transform.parent;
 			// we clone the object and position the clone at the end of the initial object
-			_clone = (GameObject)Instantiate(gameObject, _newPosition, transform.rotation);
+			_clone = (GameObject)Instantiate(gameObject, _newPosition, transform.rotation, _parent);
 			// we remove the parallax component from the clone to prevent an infinite loop
 			Parallax parallaxComponent = _clone.GetComponent<Parallax>();
 			Destroy(parallaxComponent);		

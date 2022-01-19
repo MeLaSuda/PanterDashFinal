@@ -41,6 +41,13 @@ public class TimeChangeManager : MonoBehaviour
         StartCoroutine(Blend(1.0f));
         InvokeRepeating("ChangeTime",15,12);
     }
+
+    public void StopChangeTime()
+    {
+        CancelInvoke("ChangeTime");
+        StopCoroutine("Blend");
+
+    }
     
     void ChangeTime()
     {

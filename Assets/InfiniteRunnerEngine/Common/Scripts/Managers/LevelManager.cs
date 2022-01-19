@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System;
+using Cinemachine;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using MoreMountains.Tools;
@@ -23,6 +24,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// the prefab you want for your player
 		[Header("Prefabs")]
 		public GameObject StartingPosition;
+
 		/// the list of playable characters - use this to tell what characters you want in your level, don't access that at runtime
 		public List<PlayableCharacter> PlayableCharacters;
 		/// the list of playable characters currently instantiated in the game - use this to know what characters ARE currently in your level at runtime
@@ -45,10 +47,19 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    [Header("Time Change Manager")]
 	    public TimeChangeManager[] timeChangeManager = new TimeChangeManager[12];
 
+	    [Space(10)] [Header("Background groups")]
+	    public GameObject[] bg_groups;
+
 	    [Space(10)]
 		[Header("Level Bounds")]
 		/// the line after which objects can be recycled
 		public Bounds RecycleBounds;
+
+
+		[Space(10)] [Header("Camera")]
+		/// cinemachine cameras
+		public CinemachineVirtualCamera mainCam;
+		public CinemachineVirtualCamera ghostCam;
 
 	    [Space(10)]
 		/// the line after which playable characters will die - leave it to zero if you don't want to use it
@@ -104,15 +115,20 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected float _temporarySpeedFactor;
 		protected float _temporarySpeedFactorRemainingTime;
 		protected float _temporarySavedSpeed;
-			
+		protected GameObject[] _floorObjects ;
+		protected GameObject[] _floorObjGrps;
+		
+
+		
+		
 		/// <summary>
 		/// Initialization
 		/// </summary>
 		protected virtual void Start()
 		{
 			timeChangeManager = GameObject.FindObjectsOfType<TimeChangeManager>();
-
-	        Speed = InitialSpeed;
+			var _ghostCam = GameObject.FindGameObjectsWithTag("GhostCam");
+			Speed = InitialSpeed;
 	        DistanceTraveled = 0;
 
 	        InstantiateCharacters();
@@ -207,6 +223,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
 			GameManager.Instance.AutoIncrementScore(false);
 			GameManager.Instance.AutoIncrementDistance(true);
+
+			//__ Create floor objects
+			_floorObjGrps = GameObject.FindGameObjectsWithTag("Floor");
+			mainCam.m_Follow = PlayableCharacters[0].transform;
 
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
 	    }
@@ -469,7 +489,15 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// </summary>
 		public virtual void GoIntoGhostMode(PlayableCharacter player)
 		{
-			StartCoroutine(GoIntoGhostModeCo(player));
+			foreach (TimeChangeManager tcm in timeChangeManager)
+			{
+				tcm.StopChangeTime();
+			}
+
+			bg_groups[0].SetActive(false);
+			bg_groups[1].SetActive(true);
+			ghostCam.m_Priority = 1;
+			//StartCoroutine(GoIntoGhostModeCo(player));
 		}
 
 		/// <summary>
@@ -478,8 +506,11 @@ namespace MoreMountains.InfiniteRunnerEngine
 		/// <returns>The player co.</returns>
 		protected virtual IEnumerator GoIntoGhostModeCo(PlayableCharacter player)
 		{
-			GameManager.Instance.SetStatus(GameManager.GameStatus.GhostMode);
-			player.GoIntoGhostMode();
+			while (GameManager.Instance.Status == GameManager.GameStatus.GhostMode)
+			{
+				
+			}
+			
 			yield return new WaitForSeconds(0f);
 		}
 
