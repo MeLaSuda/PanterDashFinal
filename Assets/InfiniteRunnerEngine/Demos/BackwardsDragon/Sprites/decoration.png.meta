@@ -159,7 +159,7 @@ TextureImporter:
       213: 21300102
     second: decoration_51
   externalObjects: {}
-  serializedVersion: 10
+  serializedVersion: 11
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
@@ -179,6 +179,8 @@ TextureImporter:
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -187,9 +189,9 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
+    filterMode: 1
     aniso: 16
-    mipBias: -100
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -210,9 +212,13 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -1205,6 +1211,53 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      decoration_7: 21300014
+      decoration_8: 21300016
+      decoration_26: 21300052
+      decoration_1: 21300002
+      decoration_21: 21300042
+      decoration_16: 21300032
+      decoration_36: 21300072
+      decoration_41: 21300082
+      decoration_35: 21300070
+      decoration_46: 21300092
+      decoration_33: 21300066
+      decoration_48: 21300096
+      decoration_30: 21300060
+      decoration_29: 21300058
+      decoration_6: 21300012
+      decoration_18: 21300036
+      decoration_0: 21300000
+      decoration_10: 21300020
+      decoration_4: 21300008
+      decoration_2: 21300004
+      decoration_37: 21300074
+      decoration_25: 21300050
+      decoration_44: 21300088
+      decoration_9: 21300018
+      decoration_34: 21300068
+      decoration_40: 21300080
+      decoration_47: 21300094
+      decoration_11: 21300022
+      decoration_23: 21300046
+      decoration_24: 21300048
+      decoration_22: 21300044
+      decoration_50: 21300100
+      decoration_19: 21300038
+      decoration_39: 21300078
+      decoration_49: 21300098
+      decoration_14: 21300028
+      decoration_43: 21300086
+      decoration_12: 21300024
+      decoration_32: 21300064
+      decoration_17: 21300034
+      decoration_15: 21300030
+      decoration_28: 21300056
+      decoration_38: 21300076
+      decoration_3: 21300006
+      decoration_31: 21300062
+      decoration_5: 21300010
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

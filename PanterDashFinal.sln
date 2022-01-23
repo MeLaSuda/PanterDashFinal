@@ -1,24 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Visual Studio 2010
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{4E30C4E4-914B-8D2A-03E9-223D1C946BA4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{e4c4304e-4b91-2a8d-03e9-223d1c946ba4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{ADFE7B02-461B-AF78-E476-EAE152B152BB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{027bfead-1b46-78af-e476-eae152b152bb}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
-		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{4E30C4E4-914B-8D2A-03E9-223D1C946BA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4E30C4E4-914B-8D2A-03E9-223D1C946BA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4E30C4E4-914B-8D2A-03E9-223D1C946BA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{4E30C4E4-914B-8D2A-03E9-223D1C946BA4}.Release|Any CPU.Build.0 = Release|Any CPU
-		{ADFE7B02-461B-AF78-E476-EAE152B152BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{ADFE7B02-461B-AF78-E476-EAE152B152BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{ADFE7B02-461B-AF78-E476-EAE152B152BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{ADFE7B02-461B-AF78-E476-EAE152B152BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{e4c4304e-4b91-2a8d-03e9-223d1c946ba4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e4c4304e-4b91-2a8d-03e9-223d1c946ba4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{027bfead-1b46-78af-e476-eae152b152bb}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{027bfead-1b46-78af-e476-eae152b152bb}.Debug|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

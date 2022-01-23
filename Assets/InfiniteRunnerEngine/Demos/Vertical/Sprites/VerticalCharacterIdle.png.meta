@@ -90,7 +90,7 @@ TextureImporter:
       213: 21300056
     second: VerticalCharacterIdle_28
   externalObjects: {}
-  serializedVersion: 10
+  serializedVersion: 11
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -110,6 +110,8 @@ TextureImporter:
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -118,9 +120,9 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
-    aniso: -1
-    mipBias: -100
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -141,9 +143,13 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -815,6 +821,36 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      VerticalCharacterIdle_27: 21300054
+      VerticalCharacterIdle_4: 21300008
+      VerticalCharacterIdle_6: 21300012
+      VerticalCharacterIdle_14: 21300028
+      VerticalCharacterIdle_9: 21300018
+      VerticalCharacterIdle_2: 21300004
+      VerticalCharacterIdle_7: 21300014
+      VerticalCharacterIdle_15: 21300030
+      VerticalCharacterIdle_8: 21300016
+      VerticalCharacterIdle_26: 21300052
+      VerticalCharacterIdle_19: 21300038
+      VerticalCharacterIdle_18: 21300036
+      VerticalCharacterIdle_24: 21300048
+      VerticalCharacterIdle_5: 21300010
+      VerticalCharacterIdle_23: 21300046
+      VerticalCharacterIdle_11: 21300022
+      VerticalCharacterIdle_12: 21300024
+      VerticalCharacterIdle_10: 21300020
+      VerticalCharacterIdle_22: 21300044
+      VerticalCharacterIdle_1: 21300002
+      VerticalCharacterIdle_25: 21300050
+      VerticalCharacterIdle_3: 21300006
+      VerticalCharacterIdle_21: 21300042
+      VerticalCharacterIdle_16: 21300032
+      VerticalCharacterIdle_17: 21300034
+      VerticalCharacterIdle_20: 21300040
+      VerticalCharacterIdle_0: 21300000
+      VerticalCharacterIdle_28: 21300056
+      VerticalCharacterIdle_13: 21300026
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

@@ -127,12 +127,12 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected virtual void Start()
 		{
 			timeChangeManager = GameObject.FindObjectsOfType<TimeChangeManager>();
-			var _ghostCam = GameObject.FindGameObjectsWithTag("GhostCam");
 			Speed = InitialSpeed;
 	        DistanceTraveled = 0;
 
 	        InstantiateCharacters();
 
+			// set the follow target 
 	        ManageControlScheme();
 
 	        // storage
@@ -226,7 +226,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 			//__ Create floor objects
 			_floorObjGrps = GameObject.FindGameObjectsWithTag("Floor");
-			mainCam.m_Follow = PlayableCharacters[0].transform;
+			mainCam.m_Follow = CurrentPlayableCharacters[0].transform;
 
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
 	    }
@@ -496,6 +496,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 			bg_groups[0].SetActive(false);
 			bg_groups[1].SetActive(true);
+			ghostCam.Follow = CurrentPlayableCharacters[0].transform;
 			ghostCam.m_Priority = 1;
 			//StartCoroutine(GoIntoGhostModeCo(player));
 		}

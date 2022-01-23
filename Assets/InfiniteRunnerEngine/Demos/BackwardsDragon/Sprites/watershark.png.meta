@@ -183,7 +183,7 @@ TextureImporter:
       213: 21300118
     second: watershark_59
   externalObjects: {}
-  serializedVersion: 10
+  serializedVersion: 11
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
@@ -203,6 +203,8 @@ TextureImporter:
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -211,9 +213,9 @@ TextureImporter:
   maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
+    filterMode: 1
     aniso: 16
-    mipBias: -100
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -234,9 +236,13 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -1523,6 +1529,67 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      watershark_40: 21300080
+      watershark_59: 21300118
+      watershark_34: 21300068
+      watershark_15: 21300030
+      watershark_43: 21300086
+      watershark_57: 21300114
+      watershark_10: 21300020
+      watershark_2: 21300004
+      watershark_4: 21300008
+      watershark_16: 21300032
+      watershark_5: 21300010
+      watershark_13: 21300026
+      watershark_38: 21300076
+      watershark_9: 21300018
+      watershark_41: 21300082
+      watershark_20: 21300040
+      watershark_46: 21300092
+      watershark_18: 21300036
+      watershark_27: 21300054
+      watershark_50: 21300100
+      watershark_11: 21300022
+      watershark_19: 21300038
+      watershark_36: 21300072
+      watershark_25: 21300050
+      watershark_49: 21300098
+      watershark_37: 21300074
+      watershark_42: 21300084
+      watershark_21: 21300042
+      watershark_33: 21300066
+      watershark_35: 21300070
+      watershark_12: 21300024
+      watershark_56: 21300112
+      watershark_23: 21300046
+      watershark_39: 21300078
+      watershark_7: 21300014
+      watershark_14: 21300028
+      watershark_26: 21300052
+      watershark_29: 21300058
+      watershark_48: 21300096
+      watershark_58: 21300116
+      watershark_47: 21300094
+      watershark_44: 21300088
+      watershark_1: 21300002
+      watershark_3: 21300006
+      watershark_6: 21300012
+      watershark_22: 21300044
+      watershark_30: 21300060
+      watershark_8: 21300016
+      watershark_31: 21300062
+      watershark_52: 21300104
+      watershark_45: 21300090
+      watershark_17: 21300034
+      watershark_0: 21300000
+      watershark_32: 21300064
+      watershark_55: 21300110
+      watershark_24: 21300048
+      watershark_51: 21300102
+      watershark_53: 21300106
+      watershark_54: 21300108
+      watershark_28: 21300056
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

@@ -105,7 +105,7 @@ TextureImporter:
       213: 21300066
     second: watershark-explosion_33
   externalObjects: {}
-  serializedVersion: 10
+  serializedVersion: 11
   mipmaps:
     mipMapMode: 0
     enableMipMap: 1
@@ -125,6 +125,8 @@ TextureImporter:
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -133,9 +135,9 @@ TextureImporter:
   maxTextureSize: 4096
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
+    filterMode: 1
     aniso: 16
-    mipBias: -100
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -156,9 +158,13 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -899,6 +905,41 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    nameFileIdTable:
+      watershark-explosion_6: 21300012
+      watershark-explosion_24: 21300048
+      watershark-explosion_27: 21300054
+      watershark-explosion_10: 21300020
+      watershark-explosion_19: 21300038
+      watershark-explosion_28: 21300056
+      watershark-explosion_12: 21300024
+      watershark-explosion_9: 21300018
+      watershark-explosion_0: 21300000
+      watershark-explosion_14: 21300028
+      watershark-explosion_4: 21300008
+      watershark-explosion_20: 21300040
+      watershark-explosion_11: 21300022
+      watershark-explosion_16: 21300032
+      watershark-explosion_32: 21300064
+      watershark-explosion_5: 21300010
+      watershark-explosion_2: 21300004
+      watershark-explosion_25: 21300050
+      watershark-explosion_31: 21300062
+      watershark-explosion_29: 21300058
+      watershark-explosion_22: 21300044
+      watershark-explosion_1: 21300002
+      watershark-explosion_3: 21300006
+      watershark-explosion_7: 21300014
+      watershark-explosion_13: 21300026
+      watershark-explosion_17: 21300034
+      watershark-explosion_30: 21300060
+      watershark-explosion_26: 21300052
+      watershark-explosion_18: 21300036
+      watershark-explosion_21: 21300042
+      watershark-explosion_23: 21300046
+      watershark-explosion_15: 21300030
+      watershark-explosion_8: 21300016
+      watershark-explosion_33: 21300066
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0
