@@ -53,6 +53,16 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         }
     }
 
+
+    protected void SetAllPoolableObjectsInActive()
+    {
+        for(int i = 0 ; i < _objectPoolersList.Length; i++)
+        {
+            Debug.Log(_objectPoolersList[i].name);
+        }
+        ResetCounters();
+    }
+    
     public virtual void ResetCounters()
     {
         foreach (MMMultipleObjectPooler pooler in _objectPoolersList)
@@ -101,7 +111,10 @@ public class SpawnerManager : MonoBehaviour  , MMEventListener<MMGameEvent>
         {
             SpawnerTimeEvent();
         }
-
+        else if (gameEvent.EventName == "GhostModeInitiated")
+        {
+            SetAllPoolableObjectsInActive();
+        }
     }
             
     protected virtual void OnEnable()

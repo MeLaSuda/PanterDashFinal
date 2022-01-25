@@ -47,6 +47,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			}
 			else
 			{
+				
 				GameManager.Instance.SetStatus(GameManager.GameStatus.GhostMode);
 				player.GoIntoGhostMode();
 				LevelManager.Instance.GoIntoGhostMode(player);

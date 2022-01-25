@@ -498,6 +498,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 			bg_groups[1].SetActive(true);
 			ghostCam.Follow = CurrentPlayableCharacters[0].transform;
 			ghostCam.m_Priority = 1;
+			MMEventManager.TriggerEvent(new MMGameEvent("GhostModeInitiated"));
 			//StartCoroutine(GoIntoGhostModeCo(player));
 		}
 
