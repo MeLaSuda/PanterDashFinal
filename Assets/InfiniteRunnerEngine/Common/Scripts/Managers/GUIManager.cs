@@ -52,7 +52,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	    public virtual void InitializeLives()
 	    {
 
-		    Debug.Log("Initialize Lives");
 	    	if (HeartsContainer==null)
 	    		return;
 

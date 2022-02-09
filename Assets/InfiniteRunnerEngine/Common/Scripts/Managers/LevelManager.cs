@@ -25,6 +25,8 @@ namespace MoreMountains.InfiniteRunnerEngine
 		[Header("Prefabs")]
 		public GameObject StartingPosition;
 
+		public GameObject BottomBoundry;
+
 		/// the list of playable characters - use this to tell what characters you want in your level, don't access that at runtime
 		public List<PlayableCharacter> PlayableCharacters;
 		/// the list of playable characters currently instantiated in the game - use this to know what characters ARE currently in your level at runtime
@@ -115,7 +117,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected float _temporarySpeedFactor;
 		protected float _temporarySpeedFactorRemainingTime;
 		protected float _temporarySavedSpeed;
-		protected GameObject[] _floorObjects ;
+		protected  List<GameObject> _floorObjects ;
 		protected GameObject[] _floorObjGrps;
 		
 
@@ -151,6 +153,10 @@ namespace MoreMountains.InfiniteRunnerEngine
 				GUIManager.Instance.FaderOn(false,IntroFadeDuration);
 			}
 	        
+	        BottomBoundry = GameObject.Find("BottomBoundry");
+
+	        _floorObjects = new List<GameObject>();
+
 		}
 		
 		/// <summary>
@@ -220,12 +226,22 @@ namespace MoreMountains.InfiniteRunnerEngine
 		    {
 			    tcm.StartChangeTime();
 		    }
+		    
+		    //__ Create floor objects
+		    _floorObjGrps = GameObject.FindGameObjectsWithTag("Floor");
+		    for(int i = 0 ; i < _floorObjGrps.Length;i++)
+		    {
+			    for (int j = 0; j < _floorObjGrps[i].transform.childCount; j++)
+			    {
+				    _floorObjects.Add(_floorObjGrps[i].transform.GetChild(j).gameObject);
+			    }
+		    }
+		    
 	        GameManager.Instance.SetStatus(GameManager.GameStatus.GameInProgress);
 			GameManager.Instance.AutoIncrementScore(false);
 			GameManager.Instance.AutoIncrementDistance(true);
 
-			//__ Create floor objects
-			_floorObjGrps = GameObject.FindGameObjectsWithTag("Floor");
+
 			mainCam.m_Follow = CurrentPlayableCharacters[0].transform;
 
 			MMEventManager.TriggerEvent(new MMGameEvent("GameStart"));
@@ -498,23 +514,20 @@ namespace MoreMountains.InfiniteRunnerEngine
 			bg_groups[1].SetActive(true);
 			ghostCam.Follow = CurrentPlayableCharacters[0].transform;
 			ghostCam.m_Priority = 1;
+			BottomBoundry.transform.position = new Vector3(BottomBoundry.transform.position.x, -6.0f, BottomBoundry.transform.position.z);
+
+			foreach (var f in _floorObjects)
+			{
+				f.gameObject.SetActive(false);
+			}
 			MMEventManager.TriggerEvent(new MMGameEvent("GhostModeInitiated"));
-			//StartCoroutine(GoIntoGhostModeCo(player));
 		}
 
 		/// <summary>
 		/// Coroutine that kills the player, stops the camera, resets the points.
 		/// </summary>
 		/// <returns>The player co.</returns>
-		protected virtual IEnumerator GoIntoGhostModeCo(PlayableCharacter player)
-		{
-			while (GameManager.Instance.Status == GameManager.GameStatus.GhostMode)
-			{
-				
-			}
-			
-			yield return new WaitForSeconds(0f);
-		}
+
 
 
 		/// <summary>

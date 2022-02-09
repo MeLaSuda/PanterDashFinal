@@ -495,6 +495,7 @@
 "Assets/InfiniteRunnerEngine/MMTools/StateMachine/MMStateMachine.cs"
 "Assets/LightningBolt/LightningBoltScript.cs"
 "Assets/Scripts/ActivateGameObjects.cs"
+"Assets/Scripts/HealthBarScript.cs"
 "Assets/Scripts/IntroManager.cs"
 "Assets/Scripts/Lerp2D.cs"
 "Assets/Scripts/LimitCameraMovement.cs"
