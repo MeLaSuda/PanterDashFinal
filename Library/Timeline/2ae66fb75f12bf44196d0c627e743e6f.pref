@@ -12,15 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d79cb9ecc0d4a6d428ab98a681a33897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timeInFrames: 0
-  timeAreaShownRange: {x: -0.06852105, y: 9.682024}
-  showAudioWaveform: 1
+  timeAreaShownRange: {x: 0.30644166, y: 9.3070755}
   trackScale: 1
   playRangeEnabled: 0
   timeAreaPlayRange: {x: 3.4028235e+38, y: 3.4028235e+38}
   windowTime: 0
   verticalScroll: 0
-  showMarkerHeader: 0
+  sequencerHeaderWidth: 315
   m_Keys:
   - {fileID: 8028725993177269758, guid: 2ae66fb75f12bf44196d0c627e743e6f, type: 2}
   - {fileID: 435151550587615682, guid: 2ae66fb75f12bf44196d0c627e743e6f, type: 2}
@@ -29,6 +27,7 @@ MonoBehaviour:
   - {fileID: 1894841327387871198, guid: 2ae66fb75f12bf44196d0c627e743e6f, type: 2}
   - {fileID: 7588296794205365030, guid: 2ae66fb75f12bf44196d0c627e743e6f, type: 2}
   - {fileID: -7254174203273636619, guid: 2ae66fb75f12bf44196d0c627e743e6f, type: 2}
+  - {fileID: -7372229728551762693, guid: 2ae66fb75f12bf44196d0c627e743e6f, type: 2}
   m_Vals:
   - collapsed: 0
     showMarkers: 1
@@ -63,6 +62,7 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: 
     m_MarkerTimeStampsValues: 
   - collapsed: 0
@@ -98,6 +98,7 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: 
     m_MarkerTimeStampsValues: 
   - collapsed: 0
@@ -133,6 +134,7 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: 
     m_MarkerTimeStampsValues: 
   - collapsed: 0
@@ -168,6 +170,7 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: 
     m_MarkerTimeStampsValues: 
   - collapsed: 0
@@ -203,6 +206,7 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: aee2ffff8835ffffa25e0000a45e0000b45e0000b25e0000
     m_MarkerTimeStampsValues: 663414f6dac2d90848028571dbc2d90897f3b818dcc3d90857c0af25dcc3d9081a79cbcaf4c6d90818bb22f7f2c6d908
   - collapsed: 0
@@ -238,6 +242,7 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: 
     m_MarkerTimeStampsValues: 
   - collapsed: 0
@@ -273,5 +278,42 @@ MonoBehaviour:
       y: 1
       width: 1
       height: 1
+    trackHeightExtension: 0
     m_MarkerTimeStampsKeys: b05e0000
     m_MarkerTimeStampsValues: db9acf8ec6c6d908
+  - collapsed: 1
+    showMarkers: 1
+    showInlineCurves: 0
+    inlineAnimationCurveHeight: 100
+    lastInlineCurveDataID: -1
+    inlineCurvesState:
+      scrollPos: {x: 0, y: 0}
+      m_SelectedIDs: 
+      m_LastClickedID: 0
+      m_ExpandedIDs: 
+      m_RenameOverlay:
+        m_UserAcceptedRename: 0
+        m_Name: 
+        m_OriginalName: 
+        m_EditFieldRect:
+          serializedVersion: 2
+          x: 0
+          y: 0
+          width: 0
+          height: 0
+        m_UserData: 0
+        m_IsWaitingForDelay: 0
+        m_IsRenaming: 0
+        m_OriginalEventType: 11
+        m_IsRenamingFilename: 0
+        m_ClientGUIView: {fileID: 0}
+      m_SearchString: 
+    inlineCurvesShownAreaInsideMargins:
+      serializedVersion: 2
+      x: 1
+      y: 1
+      width: 1
+      height: 1
+    trackHeightExtension: 0
+    m_MarkerTimeStampsKeys: 
+    m_MarkerTimeStampsValues: 

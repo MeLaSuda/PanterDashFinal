@@ -113,6 +113,7 @@
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\PantherDashSpawner.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Attributes\HiddenAttribute.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Attributes\InspectorButtonAttribute.cs" />
+     <Compile Include="Assets\Scripts\HealthBarScript.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Feedback\MMCameraShaker.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Singletons\PersistentSingleton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\Spawner\LinkedSpawner.cs" />
@@ -205,7 +206,6 @@
      <Compile Include="Assets\InfiniteRunnerEngine\Common\Scripts\GUI\MapButton.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\Feedback\MMFlash.cs" />
      <Compile Include="Assets\InfiniteRunnerEngine\MMTools\MMControls\MMTouchControls.cs" />
-     <Compile Include="Assets\Scripts\HealthBarScript.cs" />
      <None Include="Assets\Shaders\SpritesInvertColor.shader" />
      <None Include="Assets\InfiniteRunnerEngine\MMInterface\Common\Shaders\GreyScale.shader" />
      <None Include="Assets\Shaders\CustomBlend2Textures.shader" />
