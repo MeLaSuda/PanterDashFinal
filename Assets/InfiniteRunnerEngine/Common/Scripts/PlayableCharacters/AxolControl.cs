@@ -300,7 +300,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 		public override void Die()
 		{
-			Debug.Log("KILL THE PLAYER");
+			//__Debug.Log("KILL THE PLAYER");
 		}
 
 		public override void GoIntoGhostMode()

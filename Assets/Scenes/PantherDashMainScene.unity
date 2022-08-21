@@ -640,8 +640,8 @@ MonoBehaviour:
   DeathBounds:
     m_Center: {x: 0, y: 8.81, z: 0}
     m_Extent: {x: 10, y: 10, z: 0}
-  InitialSpeed: 20
-  MaximumSpeed: 500
+  InitialSpeed: 5
+  MaximumSpeed: 10
   SpeedAcceleration: 0.1
   IntroManager: {fileID: 579048396}
   IntroFadeDuration: 0
@@ -2506,7 +2506,7 @@ PrefabInstance:
     - target: {fileID: 1628714898757467652, guid: 6ebb406dbcbfa1849ba77bbfc1137196,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1628714898757467653, guid: 6ebb406dbcbfa1849ba77bbfc1137196,
         type: 3}
@@ -2908,7 +2908,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1775648928
 Transform:
   m_ObjectHideFlags: 0
