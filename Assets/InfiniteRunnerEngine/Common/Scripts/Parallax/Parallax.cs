@@ -19,7 +19,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 		public PossibleDirections ParallaxDirection = PossibleDirections.Left;
 		
-		protected GameObject _clone;
 		protected Vector3 _movement;
 		protected Vector3 _initialPosition;
 		protected Vector3 _newPosition;
@@ -29,7 +28,7 @@ namespace MoreMountains.InfiniteRunnerEngine
 		protected Transform _parent;
 
 		/// <summary>
-		/// On start, we store various variables and clone the object
+		/// On start, we store various variables 
 		/// </summary>
 	    protected virtual void Start()
 		{
@@ -73,20 +72,15 @@ namespace MoreMountains.InfiniteRunnerEngine
 
 
 			_initialPosition=transform.position	;
-			_parent = transform.parent;
-			// we clone the object and position the clone at the end of the initial object
-			_clone = (GameObject)Instantiate(gameObject, _newPosition, transform.rotation, _parent);
-			// we remove the parallax component from the clone to prevent an infinite loop
-			Parallax parallaxComponent = _clone.GetComponent<Parallax>();
-			Destroy(parallaxComponent);		
+			_parent = transform.parent;	
 		}
 
 		/// <summary>
-		/// On Update, we move the object and its clone
+		/// On Update, we move the object 
 		/// </summary>
 	    protected virtual void Update()
 		{		
-			// we determine the movement the object and its clone need to apply, based on their speed and the level's speed
+			// we determine the movement the object needs to apply, based on its speed and the level's speed
 	        if (LevelManager.Instance!= null)
 	        { 
 				_movement = _direction * (ParallaxSpeed/10) * LevelManager.Instance.Speed * Time.deltaTime;
@@ -98,7 +92,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 	        // we move both objects
 	        if (_scrollLevel)
 	        {
-		        _clone.transform.Translate(_movement);
 		        transform.Translate(_movement);
 	        }
 
@@ -107,7 +100,6 @@ namespace MoreMountains.InfiniteRunnerEngine
 			if (ShouldResetPosition())
 			{
 				transform.Translate(-_direction * _width);
-				_clone.transform.Translate(-_direction * _width);
 			}		
 		}
 		
